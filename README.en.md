@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/solidjak/seite/titel_en.webp" width="1000" alt="Solid JAK: Draw, mill, simulate. One program." />
+  <img src="quelltext/assets/solidjak/seite/titel_en.webp" width="1000" alt="Solid JAK: Draw, mill, simulate. One program." />
 </p>
 
 <p align="center">
@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_mac.svg" width="28%" alt="Download for Mac" /></a>
-  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_windows.svg" width="28%" alt="Download for Windows" /></a>
-  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_linux.svg" width="28%" alt="Download for Linux" /></a>
+  <a href="../../releases/latest"><img src="quelltext/assets/solidjak/seite/laden_mac.svg" width="28%" alt="Download for Mac" /></a>
+  <a href="../../releases/latest"><img src="quelltext/assets/solidjak/seite/laden_windows.svg" width="28%" alt="Download for Windows" /></a>
+  <a href="../../releases/latest"><img src="quelltext/assets/solidjak/seite/laden_linux.svg" width="28%" alt="Download for Linux" /></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/solidjak/seite/fraesen.webp" width="1000" alt="Animation: Solid JAK simulates milling a part on the machine, from stock to finished part" />
+  <img src="quelltext/assets/solidjak/seite/fraesen.webp" width="1000" alt="Animation: Solid JAK simulates milling a part on the machine, from stock to finished part" />
 </p>
 
 Solid JAK is [SolidCraft](https://github.com/tangency-labs/solidcraft) 0.78.0 plus a milling workspace called
@@ -29,23 +29,23 @@ there.
 
 ### 1. Draw
 
-<img src="assets/solidjak/seite/zeichnen.webp" width="1000" alt="Animation: a part takes shape step by step" />
+<img src="quelltext/assets/solidjak/seite/zeichnen.webp" width="1000" alt="Animation: a part takes shape step by step" />
 
 ### 2. Plan toolpaths
 
-<img src="assets/solidjak/seite/bahnen.webp" width="1000" alt="Toolpaths on the part, with the list of operations and times" />
+<img src="quelltext/assets/solidjak/seite/bahnen.webp" width="1000" alt="Toolpaths on the part, with the list of operations and times" />
 
 ### 3. Simulate and compare
 
 The simulation removes the stock. The comparison then shows it in colour: green fits, blue still has material left.
 
-<img src="assets/solidjak/seite/vergleich.webp" width="1000" alt="The milled part compared with the model in colour" />
+<img src="quelltext/assets/solidjak/seite/vergleich.webp" width="1000" alt="The milled part compared with the model in colour" />
 
 ### 4. Tick the checklist and save G-code
 
 There is no file until the check finds nothing and the checklist is ticked.
 
-<img src="assets/solidjak/seite/checkliste.webp" width="1000" alt="Checklist before saving, with zero point, clamping and tools" />
+<img src="quelltext/assets/solidjak/seite/checkliste.webp" width="1000" alt="Checklist before saving, with zero point, clamping and tools" />
 
 ## What the milling part can do
 
@@ -76,10 +76,10 @@ The milling workspace itself is in German so far; help with a translation is wel
 Mac and Windows show a warning at the first start because the programs are not registered with Apple and
 Microsoft. The guide explains what to do.
 
-Build it yourself with `cargo run --release -p solidcraft`.
+In the folder `quelltext` (source code), build it yourself with `cargo run --release -p solidcraft`.
 
 ## Licence
 
 MIT, © 2026 JAK, see [LIZENZ.txt](LIZENZ.txt). SolidCraft: © 2026 SolidCraft contributors, [MIT](LICENSE-MIT) or
-[Apache-2.0](LICENSE-APACHE). All other parts: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) and
-[ATTRIBUTION.md](ATTRIBUTION.md).
+[Apache-2.0](LICENSE-APACHE). All other parts: [THIRD-PARTY-LICENSES.txt](quelltext/THIRD-PARTY-LICENSES.txt) and
+[ATTRIBUTION.md](quelltext/ATTRIBUTION.md).

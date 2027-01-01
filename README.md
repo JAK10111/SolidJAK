@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/solidjak/seite/titel.webp" width="1000" alt="Solid JAK: Zeichnen, fräsen, simulieren. Ein Programm." />
+  <img src="quelltext/assets/solidjak/seite/titel.webp" width="1000" alt="Solid JAK: Zeichnen, fräsen, simulieren. Ein Programm." />
 </p>
 
 <p align="center">
@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_mac.svg" width="28%" alt="Für Mac laden" /></a>
-  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_windows.svg" width="28%" alt="Für Windows laden" /></a>
-  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_linux.svg" width="28%" alt="Für Linux laden" /></a>
+  <a href="../../releases/latest"><img src="quelltext/assets/solidjak/seite/laden_mac.svg" width="28%" alt="Für Mac laden" /></a>
+  <a href="../../releases/latest"><img src="quelltext/assets/solidjak/seite/laden_windows.svg" width="28%" alt="Für Windows laden" /></a>
+  <a href="../../releases/latest"><img src="quelltext/assets/solidjak/seite/laden_linux.svg" width="28%" alt="Für Linux laden" /></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/solidjak/seite/fraesen.webp" width="1000" alt="Animation: Solid JAK simuliert das Fräsen eines Teils auf der Maschine, vom Rohteil bis zum fertigen Teil" />
+  <img src="quelltext/assets/solidjak/seite/fraesen.webp" width="1000" alt="Animation: Solid JAK simuliert das Fräsen eines Teils auf der Maschine, vom Rohteil bis zum fertigen Teil" />
 </p>
 
 Solid JAK ist [SolidCraft](https://github.com/tangency-labs/solidcraft) 0.78.0, ergänzt um den Arbeitsbereich
@@ -29,23 +29,23 @@ nicht dort.
 
 ### 1. Zeichnen
 
-<img src="assets/solidjak/seite/zeichnen.webp" width="1000" alt="Animation: Ein Teil entsteht Schritt für Schritt, erst die Platte, dann Tasche, Kuppel, Bohrungen und Rundung" />
+<img src="quelltext/assets/solidjak/seite/zeichnen.webp" width="1000" alt="Animation: Ein Teil entsteht Schritt für Schritt, erst die Platte, dann Tasche, Kuppel, Bohrungen und Rundung" />
 
 ### 2. Fräsbahnen rechnen
 
-<img src="assets/solidjak/seite/bahnen.webp" width="1000" alt="Fräsbahnen für das Teil, links die Liste der Bearbeitungen mit Zeiten" />
+<img src="quelltext/assets/solidjak/seite/bahnen.webp" width="1000" alt="Fräsbahnen für das Teil, links die Liste der Bearbeitungen mit Zeiten" />
 
 ### 3. Simulieren und vergleichen
 
 Die Simulation trägt das Rohteil ab. Danach zeigt der Vergleich in Farbe: Grün passt, bei Blau steht noch Material.
 
-<img src="assets/solidjak/seite/vergleich.webp" width="1000" alt="Vergleich des gefrästen Teils mit dem Modell in Farbe" />
+<img src="quelltext/assets/solidjak/seite/vergleich.webp" width="1000" alt="Vergleich des gefrästen Teils mit dem Modell in Farbe" />
 
 ### 4. Abhaken und G-Code speichern
 
 Erst wenn die Prüfung nichts findet und die Checkliste abgehakt ist, gibt es eine Datei.
 
-<img src="assets/solidjak/seite/checkliste.webp" width="1000" alt="Checkliste vor dem Speichern mit Nullpunkt, Spannung und Werkzeugen" />
+<img src="quelltext/assets/solidjak/seite/checkliste.webp" width="1000" alt="Checkliste vor dem Speichern mit Nullpunkt, Spannung und Werkzeugen" />
 
 ## Was das Fräsen kann
 
@@ -80,16 +80,17 @@ sind. Was zu tun ist, steht in der Anleitung.
 <details>
 <summary><strong>Selbst bauen</strong></summary>
 
-Gebraucht wird [Rust](https://rustup.rs) (die Version steht in `rust-toolchain.toml`).
+Der Quelltext liegt im Ordner [quelltext](quelltext). Gebraucht wird [Rust](https://rustup.rs) (die Version steht in `rust-toolchain.toml`).
 
 ```sh
+cd quelltext
 cargo run --release -p solidcraft          # das Programm
 cargo test -p solidjak-cam                 # Tests des Fräskerns
 ```
 
 Der Fräskern liegt in `crates/cam`, die Befehle in `crates/engine/src/cmd/manufacture.rs`, die Fenster in
 `crates/ui-egui/src/manufacture*.rs`, Installer und Paketbau in `solidjak`. Mehr dazu in
-[solidjak/AUFBAU.md](solidjak/AUFBAU.md). Der Rest ist SolidCraft; dessen Anleitungen liegen in `docs`.
+[solidjak/AUFBAU.md](quelltext/solidjak/AUFBAU.md). Der Rest ist SolidCraft; dessen Anleitungen liegen in `docs`.
 
 </details>
 
@@ -97,5 +98,5 @@ Der Fräskern liegt in `crates/cam`, die Befehle in `crates/engine/src/cmd/manuf
 
 © 2026 JAK. Jeder darf Solid JAK kostenlos benutzen, verändern und weitergeben (MIT-Lizenz, siehe
 [LIZENZ.txt](LIZENZ.txt)). SolidCraft: © 2026 SolidCraft contributors, [MIT](LICENSE-MIT) oder
-[Apache-2.0](LICENSE-APACHE). Alle übrigen Bausteine: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) und
-[ATTRIBUTION.md](ATTRIBUTION.md).
+[Apache-2.0](LICENSE-APACHE). Alle übrigen Bausteine: [THIRD-PARTY-LICENSES.txt](quelltext/THIRD-PARTY-LICENSES.txt) und
+[ATTRIBUTION.md](quelltext/ATTRIBUTION.md).

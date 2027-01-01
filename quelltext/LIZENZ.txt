@@ -1,0 +1,58 @@
+DEUTSCH
+--------------------------------------------------------------------------------
+
+Solid JAK – © 2026 JAK
+
+Solid JAK ist ein Projekt auf Basis von SolidCraft: Es ist SolidCraft, ergänzt um das Fräsen (CAM).
+Solid JAK ist inoffiziell und stammt nicht vom SolidCraft-Team.
+
+Jeder darf es kostenlos benutzen, verändern und weitergeben (MIT-Lizenz). Benutzung auf eigene
+Gefahr: Jeden G-Code vor dem Fräsen selbst prüfen.
+
+Bausteine von anderen, deren Lizenztexte beim Weitergeben dabeibleiben müssen:
+- SolidCraft (github.com/tangency-labs/solidcraft), © 2026 SolidCraft contributors, MIT oder
+  Apache-2.0: LICENSE-MIT, LICENSE-APACHE, NOTICE
+- Schruppen „Adaptiv“ aus MitCad (github.com/mitcad/Mitcad), © 2026 MitCad contributors, MIT, und
+  alle weiteren Programmteile und Schriften: THIRD-PARTY-LICENSES.txt
+- Symbole und andere Dateien, einzeln aufgeführt: ATTRIBUTION.md
+
+ENGLISH
+--------------------------------------------------------------------------------
+
+Solid JAK – © 2026 JAK
+
+Solid JAK is a project based on SolidCraft: it is SolidCraft, extended with milling (CAM).
+Solid JAK is unofficial and does not come from the SolidCraft team.
+
+Anyone may use, change and share it free of charge (MIT License). Use at your own risk: check
+every G-code program yourself before milling.
+
+Parts made by others, whose licence texts must stay with every copy:
+- SolidCraft (github.com/tangency-labs/solidcraft), © 2026 SolidCraft contributors, MIT or
+  Apache-2.0: LICENSE-MIT, LICENSE-APACHE, NOTICE
+- The “Adaptive” roughing from MitCad (github.com/mitcad/Mitcad), © 2026 MitCad contributors, MIT,
+  and all other program parts and fonts: THIRD-PARTY-LICENSES.txt
+- Icons and other files, one by one: ATTRIBUTION.md
+
+MIT LICENSE
+--------------------------------------------------------------------------------
+
+Copyright (c) 2026 JAK
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
