@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Folder Tack</title>
+  <path d="M7 49L7 14Q7 10 11 10L23 10L29 16L53 16Q57 16 57 20L57 49Z" fill="#8e9faf"/>
+  <path d="M7 49L7 14Q7 10 11 10L23 10L29 16L53 16Q57 16 57 20L57 49Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9 23L55 23A4 4 0 0 1 59 27L59 50A4 4 0 0 1 55 54L9 54A4 4 0 0 1 5 50L5 27A4 4 0 0 1 9 23Z" fill="#e2e8ef"/>
+  <path d="M9 23L55 23A4 4 0 0 1 59 27L59 50A4 4 0 0 1 55 54L9 54A4 4 0 0 1 5 50L5 27A4 4 0 0 1 9 23Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20 46Q23 31 32 31Q41 31 44 46Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

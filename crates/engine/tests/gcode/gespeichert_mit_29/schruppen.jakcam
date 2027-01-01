@@ -1,0 +1,5589 @@
+{
+  "program": {
+    "number": 2001,
+    "name": "Teil",
+    "comment": "",
+    "machine": {
+      "name": "JAK Fräse",
+      "description": "Eigenbau, Mach4 Hobby, WXHC MK6-M4, Kreuztisch, SBR20",
+      "min_rpm": 0.0,
+      "max_rpm": 4150.0,
+      "max_feed": 3000.0,
+      "rapid": 3000.0,
+      "x": {
+        "min": 0.0,
+        "max": 750.0
+      },
+      "y": {
+        "min": 0.0,
+        "max": 400.0
+      },
+      "z": {
+        "min": -610.0,
+        "max": 0.0
+      },
+      "magazine_pockets": 0,
+      "tool_change": "ManualStop",
+      "tool_change_seconds": 60.0,
+      "coolant": true,
+      "rapid_axes": [
+        3000.0,
+        3000.0,
+        1200.0
+      ],
+      "max_plunge": null,
+      "accel": [
+        300.0,
+        300.0,
+        80.0
+      ]
+    },
+    "setup": {
+      "name": "Setup1",
+      "wcs": 54,
+      "stock": {
+        "min": [
+          0.0,
+          0.0,
+          -24.0
+        ],
+        "max": [
+          64.0,
+          44.0,
+          0.0
+        ]
+      },
+      "clearance": 15.0,
+      "retract": 5.0,
+      "model_body": "Teil",
+      "stock_spec": {
+        "mode": "RelativeBox",
+        "offset_mode": "SidesAndTopBottom",
+        "side": 2.0,
+        "top": 1.0,
+        "bottom": 0.0,
+        "sides": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "round_up": 0.0,
+        "size": [
+          100.0,
+          100.0,
+          20.0
+        ],
+        "diameter": 50.0,
+        "length": 50.0,
+        "inner_diameter": 0.0,
+        "above_model": 0.0,
+        "solid": null
+      },
+      "origin_spec": {
+        "mode": "StockBoxPoint",
+        "point": [
+          0,
+          0,
+          2
+        ],
+        "at": null
+      },
+      "origin_world": [
+        -1.9999999999999964,
+        -2.0,
+        24.0
+      ],
+      "stock_shape": {
+        "Box": {
+          "min": [
+            0.0,
+            0.0,
+            -24.0
+          ],
+          "max": [
+            64.0,
+            44.0,
+            0.0
+          ]
+        }
+      },
+      "wcs_call": 0,
+      "multiple_wcs": false,
+      "model_z": [
+        -24.0,
+        -1.0
+      ],
+      "fixture": null,
+      "orientation": "normal"
+    },
+    "operations": [
+      {
+        "name": "Adaptiv1",
+        "tool": 2,
+        "enabled": true,
+        "preset": null,
+        "spindle_rpm": null,
+        "feed": null,
+        "plunge_feed": null,
+        "ramp_feed": null,
+        "coolant": null,
+        "kind": {
+          "Rough3D": {
+            "adaptive": true,
+            "top": null,
+            "bottom": null,
+            "stepdown": 3.0,
+            "stepover": 1.5,
+            "stock_radial": 0.3,
+            "stock_axial": 0.2,
+            "tolerance": 0.02,
+            "ramp_angle": 2.0,
+            "climb": true,
+            "fine_stepdown": null
+          }
+        },
+        "heights": null,
+        "more_shapes": [],
+        "model_print": null,
+        "linking": null,
+        "limits": null,
+        "folder": null,
+        "adapt_feed": true
+      },
+      {
+        "name": "3D-Tasche1",
+        "tool": 2,
+        "enabled": true,
+        "preset": null,
+        "spindle_rpm": null,
+        "feed": null,
+        "plunge_feed": null,
+        "ramp_feed": null,
+        "coolant": null,
+        "kind": {
+          "Rough3D": {
+            "adaptive": false,
+            "top": null,
+            "bottom": null,
+            "stepdown": 3.0,
+            "stepover": 2.5,
+            "stock_radial": 0.3,
+            "stock_axial": 0.2,
+            "tolerance": 0.02,
+            "ramp_angle": 2.0,
+            "climb": true,
+            "fine_stepdown": null
+          }
+        },
+        "heights": null,
+        "more_shapes": [],
+        "model_print": null,
+        "linking": null,
+        "limits": null,
+        "folder": null,
+        "adapt_feed": true
+      },
+      {
+        "name": "Flach1",
+        "tool": 2,
+        "enabled": true,
+        "preset": null,
+        "spindle_rpm": null,
+        "feed": null,
+        "plunge_feed": null,
+        "ramp_feed": null,
+        "coolant": null,
+        "kind": {
+          "Flat3D": {
+            "top": null,
+            "bottom": null,
+            "stepover": null,
+            "tolerance": 0.01,
+            "stock_radial": 0.0,
+            "stock_axial": 0.0,
+            "horizontal": false,
+            "passes": 1,
+            "pass_step": 0.5
+          }
+        },
+        "heights": null,
+        "more_shapes": [],
+        "model_print": null,
+        "linking": null,
+        "limits": null,
+        "folder": null,
+        "adapt_feed": true
+      }
+    ]
+  },
+  "tools": {
+    "name": "Solid JAK Standard",
+    "tools": [
+      {
+        "number": 1,
+        "kind": "FlatEndMill",
+        "description": "Schaftfräser Ø5",
+        "diameter": 5.0,
+        "corner_radius": 0.0,
+        "tip_angle": 0.0,
+        "flutes": 3,
+        "flute_length": 13.0,
+        "stickout": 25.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 5.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 1,
+        "diameter_offset": 1,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 4150.0,
+          "feed": 249.0,
+          "plunge_feed": 83.0,
+          "stepdown": 1.0,
+          "stepover": 0.4
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 249.0,
+              "plunge_feed": 83.0,
+              "stepdown": 1.0,
+              "stepover": 0.4
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 498.0,
+              "plunge_feed": 166.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "kind": "FlatEndMill",
+        "description": "Schaftfräser Ø6",
+        "diameter": 6.0,
+        "corner_radius": 0.0,
+        "tip_angle": 0.0,
+        "flutes": 3,
+        "flute_length": 15.0,
+        "stickout": 25.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 6.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 2,
+        "diameter_offset": 2,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 4150.0,
+          "feed": 249.0,
+          "plunge_feed": 83.0,
+          "stepdown": 1.0,
+          "stepover": 0.4
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 249.0,
+              "plunge_feed": 83.0,
+              "stepdown": 1.0,
+              "stepover": 0.4
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 498.0,
+              "plunge_feed": 166.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "kind": "FlatEndMill",
+        "description": "Schaftfräser Ø8",
+        "diameter": 8.0,
+        "corner_radius": 0.0,
+        "tip_angle": 0.0,
+        "flutes": 3,
+        "flute_length": 20.0,
+        "stickout": 32.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 8.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 3,
+        "diameter_offset": 3,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 3183.0,
+          "feed": 286.0,
+          "plunge_feed": 95.0,
+          "stepdown": 1.0,
+          "stepover": 0.4
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 3183.0,
+              "feed": 286.0,
+              "plunge_feed": 95.0,
+              "stepdown": 1.0,
+              "stepover": 0.4
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 747.0,
+              "plunge_feed": 249.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "kind": "FlatEndMill",
+        "description": "Schaftfräser Ø10",
+        "diameter": 10.0,
+        "corner_radius": 0.0,
+        "tip_angle": 0.0,
+        "flutes": 3,
+        "flute_length": 25.0,
+        "stickout": 40.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 10.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 4,
+        "diameter_offset": 4,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 2546.0,
+          "feed": 229.0,
+          "plunge_feed": 76.0,
+          "stepdown": 1.0,
+          "stepover": 0.4
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 2546.0,
+              "feed": 229.0,
+              "plunge_feed": 76.0,
+              "stepdown": 1.0,
+              "stepover": 0.4
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 747.0,
+              "plunge_feed": 249.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "kind": "FlatEndMill",
+        "description": "Schaftfräser Ø12",
+        "diameter": 12.0,
+        "corner_radius": 0.0,
+        "tip_angle": 0.0,
+        "flutes": 3,
+        "flute_length": 30.0,
+        "stickout": 48.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 12.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 5,
+        "diameter_offset": 5,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 2122.0,
+          "feed": 223.0,
+          "plunge_feed": 74.0,
+          "stepdown": 1.0,
+          "stepover": 0.4
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 2122.0,
+              "feed": 223.0,
+              "plunge_feed": 74.0,
+              "stepdown": 1.0,
+              "stepover": 0.4
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 747.0,
+              "plunge_feed": 249.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "kind": "BallEndMill",
+        "description": "Kugelfräser Ø6",
+        "diameter": 6.0,
+        "corner_radius": 3.0,
+        "tip_angle": 0.0,
+        "flutes": 2,
+        "flute_length": 15.0,
+        "stickout": 25.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 6.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 6,
+        "diameter_offset": 6,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 4150.0,
+          "feed": 166.0,
+          "plunge_feed": 55.0,
+          "stepdown": 1.0,
+          "stepover": 0.4
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 166.0,
+              "plunge_feed": 55.0,
+              "stepdown": 1.0,
+              "stepover": 0.4
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 332.0,
+              "plunge_feed": 111.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "kind": "BallEndMill",
+        "description": "Kugelfräser Ø8",
+        "diameter": 8.0,
+        "corner_radius": 4.0,
+        "tip_angle": 0.0,
+        "flutes": 2,
+        "flute_length": 20.0,
+        "stickout": 32.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 8.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 7,
+        "diameter_offset": 7,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 3183.0,
+          "feed": 191.0,
+          "plunge_feed": 64.0,
+          "stepdown": 1.0,
+          "stepover": 0.4
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 3183.0,
+              "feed": 191.0,
+              "plunge_feed": 64.0,
+              "stepdown": 1.0,
+              "stepover": 0.4
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 498.0,
+              "plunge_feed": 166.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "kind": "BallEndMill",
+        "description": "Kugelfräser Ø10",
+        "diameter": 10.0,
+        "corner_radius": 5.0,
+        "tip_angle": 0.0,
+        "flutes": 2,
+        "flute_length": 25.0,
+        "stickout": 40.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 10.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 8,
+        "diameter_offset": 8,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 2546.0,
+          "feed": 153.0,
+          "plunge_feed": 51.0,
+          "stepdown": 1.0,
+          "stepover": 0.4
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 2546.0,
+              "feed": 153.0,
+              "plunge_feed": 51.0,
+              "stepdown": 1.0,
+              "stepover": 0.4
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 498.0,
+              "plunge_feed": 166.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "kind": "BullNoseEndMill",
+        "description": "Eckradiusfräser Ø8 R1",
+        "diameter": 8.0,
+        "corner_radius": 1.0,
+        "tip_angle": 0.0,
+        "flutes": 2,
+        "flute_length": 20.0,
+        "stickout": 32.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 8.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 9,
+        "diameter_offset": 9,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 3183.0,
+          "feed": 191.0,
+          "plunge_feed": 64.0,
+          "stepdown": 1.0,
+          "stepover": 0.4
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 3183.0,
+              "feed": 191.0,
+              "plunge_feed": 64.0,
+              "stepdown": 1.0,
+              "stepover": 0.4
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 498.0,
+              "plunge_feed": 166.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "kind": "BullNoseEndMill",
+        "description": "Eckradiusfräser Ø10 R1",
+        "diameter": 10.0,
+        "corner_radius": 1.0,
+        "tip_angle": 0.0,
+        "flutes": 2,
+        "flute_length": 25.0,
+        "stickout": 40.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 10.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 10,
+        "diameter_offset": 10,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 2546.0,
+          "feed": 153.0,
+          "plunge_feed": 51.0,
+          "stepdown": 1.0,
+          "stepover": 0.4
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 2546.0,
+              "feed": 153.0,
+              "plunge_feed": 51.0,
+              "stepdown": 1.0,
+              "stepover": 0.4
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 498.0,
+              "plunge_feed": 166.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "kind": "Drill",
+        "description": "Bohrer Ø3.3 (Kernloch M4)",
+        "diameter": 3.3,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 26.0,
+        "stickout": 33.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 3.3,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 11,
+        "diameter_offset": 11,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 2411.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 0.83,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 2411.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 0.83,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 342.0,
+              "plunge_feed": 342.0,
+              "stepdown": 1.65,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "kind": "Drill",
+        "description": "Bohrer Ø4.2 (Kernloch M5)",
+        "diameter": 4.2,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 34.0,
+        "stickout": 42.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 4.2,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 12,
+        "diameter_offset": 12,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 1895.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 1.05,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 1895.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 1.05,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 436.0,
+              "plunge_feed": 436.0,
+              "stepdown": 2.1,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "kind": "Drill",
+        "description": "Bohrer Ø5 (Kernloch M6)",
+        "diameter": 5.0,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 40.0,
+        "stickout": 50.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 5.0,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 13,
+        "diameter_offset": 13,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 1592.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 1.25,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 1592.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 1.25,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 3820.0,
+              "feed": 478.0,
+              "plunge_feed": 478.0,
+              "stepdown": 2.5,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "kind": "Drill",
+        "description": "Bohrer Ø6.8 (Kernloch M8)",
+        "diameter": 6.8,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 54.0,
+        "stickout": 68.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 6.8,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 14,
+        "diameter_offset": 14,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 1170.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 1.7,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 1170.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 1.7,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 2809.0,
+              "feed": 478.0,
+              "plunge_feed": 478.0,
+              "stepdown": 3.4,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "kind": "Drill",
+        "description": "Bohrer Ø8.5 (Kernloch M10)",
+        "diameter": 8.5,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 68.0,
+        "stickout": 85.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 8.5,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 15,
+        "diameter_offset": 15,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 936.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 2.13,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 936.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 2.13,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 2247.0,
+              "feed": 477.0,
+              "plunge_feed": 477.0,
+              "stepdown": 4.25,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "kind": "Drill",
+        "description": "Bohrer Ø10.2 (Kernloch M12)",
+        "diameter": 10.2,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 82.0,
+        "stickout": 102.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 10.2,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 16,
+        "diameter_offset": 16,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 780.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 2.55,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 780.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 2.55,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 1872.0,
+              "feed": 477.0,
+              "plunge_feed": 477.0,
+              "stepdown": 5.1,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "kind": "Countersink",
+        "description": "Kegelsenker 90° Ø12.4",
+        "diameter": 12.4,
+        "corner_radius": 0.0,
+        "tip_angle": 90.0,
+        "flutes": 3,
+        "flute_length": 6.2,
+        "stickout": 40.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 10.0,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 17,
+        "diameter_offset": 17,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 385.0,
+          "feed": 60.0,
+          "plunge_feed": 60.0,
+          "stepdown": 0.0,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 385.0,
+              "feed": 60.0,
+              "plunge_feed": 60.0,
+              "stepdown": 0.0,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 1540.0,
+              "feed": 120.0,
+              "plunge_feed": 120.0,
+              "stepdown": 0.0,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "kind": "Countersink",
+        "description": "Kegelsenker 90° Ø16.5",
+        "diameter": 16.5,
+        "corner_radius": 0.0,
+        "tip_angle": 90.0,
+        "flutes": 3,
+        "flute_length": 8.25,
+        "stickout": 40.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 10.0,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 18,
+        "diameter_offset": 18,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 289.0,
+          "feed": 60.0,
+          "plunge_feed": 60.0,
+          "stepdown": 0.0,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 289.0,
+              "feed": 60.0,
+              "plunge_feed": 60.0,
+              "stepdown": 0.0,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 1157.0,
+              "feed": 120.0,
+              "plunge_feed": 120.0,
+              "stepdown": 0.0,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 19,
+        "kind": "ChamferMill",
+        "description": "Fasenfräser 90° Ø10",
+        "diameter": 10.0,
+        "corner_radius": 0.0,
+        "tip_angle": 90.0,
+        "flutes": 3,
+        "flute_length": 5.0,
+        "stickout": 40.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 10.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 19,
+        "diameter_offset": 19,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 1910.0,
+          "feed": 200.0,
+          "plunge_feed": 80.0,
+          "stepdown": 0.5,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 1910.0,
+              "feed": 200.0,
+              "plunge_feed": 80.0,
+              "stepdown": 0.5,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 400.0,
+              "plunge_feed": 160.0,
+              "stepdown": 0.5,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 20,
+        "kind": "ThreadMill",
+        "description": "Gewindefräser Einzahn 60° Ø4,7 (ab M6)",
+        "diameter": 4.7,
+        "corner_radius": 0.0,
+        "tip_angle": 60.0,
+        "flutes": 3,
+        "flute_length": 14.0,
+        "stickout": 19.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 6.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 20,
+        "diameter_offset": 20,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 4064.0,
+          "feed": 244.0,
+          "plunge_feed": 122.0,
+          "stepdown": 0.0,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 4064.0,
+              "feed": 244.0,
+              "plunge_feed": 122.0,
+              "stepdown": 0.0,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 498.0,
+              "plunge_feed": 166.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 21,
+        "kind": "ThreadMill",
+        "description": "Gewindefräser Einzahn 60° Ø7,9 (ab M10)",
+        "diameter": 7.9,
+        "corner_radius": 0.0,
+        "tip_angle": 60.0,
+        "flutes": 3,
+        "flute_length": 24.0,
+        "stickout": 32.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 8.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 21,
+        "diameter_offset": 21,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 2418.0,
+          "feed": 145.0,
+          "plunge_feed": 73.0,
+          "stepdown": 0.0,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 2418.0,
+              "feed": 145.0,
+              "plunge_feed": 73.0,
+              "stepdown": 0.0,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 747.0,
+              "plunge_feed": 249.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 22,
+        "kind": "Drill",
+        "description": "Bohrer Ø3,4 (Durchgang M3)",
+        "diameter": 3.4,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 27.0,
+        "stickout": 34.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 3.4,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 22,
+        "diameter_offset": 22,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 2341.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 0.85,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 2341.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 0.85,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 353.0,
+              "plunge_feed": 353.0,
+              "stepdown": 1.7,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 23,
+        "kind": "Drill",
+        "description": "Bohrer Ø4,5 (Durchgang M4)",
+        "diameter": 4.5,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 36.0,
+        "stickout": 45.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 4.5,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 23,
+        "diameter_offset": 23,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 1768.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 1.13,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 1768.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 1.13,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 467.0,
+              "plunge_feed": 467.0,
+              "stepdown": 2.25,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 24,
+        "kind": "Drill",
+        "description": "Bohrer Ø5,5 (Durchgang M5)",
+        "diameter": 5.5,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 44.0,
+        "stickout": 55.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 5.5,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 24,
+        "diameter_offset": 24,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 1447.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 1.38,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 1447.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 1.38,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 3472.0,
+              "feed": 477.0,
+              "plunge_feed": 477.0,
+              "stepdown": 2.75,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 25,
+        "kind": "Drill",
+        "description": "Bohrer Ø6,6 (Durchgang M6)",
+        "diameter": 6.6,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 53.0,
+        "stickout": 66.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 6.6,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 25,
+        "diameter_offset": 25,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 1206.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 1.65,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 1206.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 1.65,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 2894.0,
+              "feed": 478.0,
+              "plunge_feed": 478.0,
+              "stepdown": 3.3,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "kind": "Drill",
+        "description": "Bohrer Ø9 (Durchgang M8)",
+        "diameter": 9.0,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 72.0,
+        "stickout": 90.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 9.0,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 26,
+        "diameter_offset": 26,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 884.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 2.25,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 884.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 2.25,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 2122.0,
+              "feed": 477.0,
+              "plunge_feed": 477.0,
+              "stepdown": 4.5,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "kind": "Drill",
+        "description": "Bohrer Ø11 (Durchgang M10)",
+        "diameter": 11.0,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 88.0,
+        "stickout": 110.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 11.0,
+        "material": "Hss",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 27,
+        "diameter_offset": 27,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 723.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 2.75,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 723.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 2.75,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 1736.0,
+              "feed": 477.0,
+              "plunge_feed": 477.0,
+              "stepdown": 5.5,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "kind": "Drill",
+        "description": "Bohrer Ø13,5 (Durchgang M12)",
+        "diameter": 13.5,
+        "corner_radius": 0.0,
+        "tip_angle": 118.0,
+        "flutes": 2,
+        "flute_length": 108.0,
+        "stickout": 135.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 13.5,
+        "material": "Hss",
+        "holder": "BT30 ER32",
+        "holder_shape": null,
+        "length_offset": 28,
+        "diameter_offset": 28,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 589.0,
+          "feed": 127.0,
+          "plunge_feed": 127.0,
+          "stepdown": 3.38,
+          "stepover": 0.0
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 589.0,
+              "feed": 127.0,
+              "plunge_feed": 127.0,
+              "stepdown": 3.38,
+              "stepover": 0.0
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 1415.0,
+              "feed": 478.0,
+              "plunge_feed": 478.0,
+              "stepdown": 6.75,
+              "stepover": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "kind": "Engraver",
+        "description": "Gravierstichel 60° Spitze 0,2",
+        "diameter": 6.0,
+        "corner_radius": 0.0,
+        "tip_angle": 60.0,
+        "tip_width": 0.2,
+        "flutes": 1,
+        "flute_length": 5.0,
+        "stickout": 25.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 6.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 29,
+        "diameter_offset": 29,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 4150.0,
+          "feed": 60.0,
+          "plunge_feed": 30.0,
+          "stepdown": 0.1,
+          "stepover": 0.1
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 60.0,
+              "plunge_feed": 30.0,
+              "stepdown": 0.1,
+              "stepover": 0.1
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 166.0,
+              "plunge_feed": 55.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 30,
+        "kind": "Engraver",
+        "description": "Gravierstichel 90° Spitze 0,2",
+        "diameter": 6.0,
+        "corner_radius": 0.0,
+        "tip_angle": 90.0,
+        "tip_width": 0.2,
+        "flutes": 1,
+        "flute_length": 2.9,
+        "stickout": 25.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 6.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 30,
+        "diameter_offset": 30,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 4150.0,
+          "feed": 60.0,
+          "plunge_feed": 30.0,
+          "stepdown": 0.1,
+          "stepover": 0.1
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 60.0,
+              "plunge_feed": 30.0,
+              "stepdown": 0.1,
+              "stepover": 0.1
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 166.0,
+              "plunge_feed": 55.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 31,
+        "kind": "Engraver",
+        "description": "Gravierstichel 30° Spitze 0,1",
+        "diameter": 6.0,
+        "corner_radius": 0.0,
+        "tip_angle": 30.0,
+        "tip_width": 0.1,
+        "flutes": 1,
+        "flute_length": 11.0,
+        "stickout": 25.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 6.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 31,
+        "diameter_offset": 31,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 4150.0,
+          "feed": 60.0,
+          "plunge_feed": 30.0,
+          "stepdown": 0.1,
+          "stepover": 0.1
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 60.0,
+              "plunge_feed": 30.0,
+              "stepdown": 0.1,
+              "stepover": 0.1
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 166.0,
+              "plunge_feed": 55.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 32,
+        "kind": "BallEndMill",
+        "description": "Kugelfräser Ø1",
+        "diameter": 1.0,
+        "corner_radius": 0.5,
+        "tip_angle": 0.0,
+        "flutes": 2,
+        "flute_length": 2.0,
+        "stickout": 20.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 3.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 32,
+        "diameter_offset": 32,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 4150.0,
+          "feed": 42.0,
+          "plunge_feed": 17.0,
+          "stepdown": 0.05,
+          "stepover": 0.1
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 42.0,
+              "plunge_feed": 17.0,
+              "stepdown": 0.05,
+              "stepover": 0.1
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 332.0,
+              "plunge_feed": 111.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      },
+      {
+        "number": 33,
+        "kind": "BallEndMill",
+        "description": "Kugelfräser Ø2",
+        "diameter": 2.0,
+        "corner_radius": 1.0,
+        "tip_angle": 0.0,
+        "flutes": 2,
+        "flute_length": 4.0,
+        "stickout": 20.0,
+        "overall_length": 0.0,
+        "shoulder_length": 0.0,
+        "shank_diameter": 3.0,
+        "material": "Carbide",
+        "holder": "BT30-ER20-70",
+        "holder_shape": {
+          "name": "BT30-ER20-70",
+          "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+          "vendor": "",
+          "interface": "BT30",
+          "collet": "ER20",
+          "max_clamp": 13.0,
+          "taper_length": 48.4,
+          "pull_stud_length": 25.0,
+          "nut_wrench": 30.0,
+          "segments": [
+            {
+              "height": 29.78,
+              "lower_diameter": 33.78,
+              "upper_diameter": 33.78
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 38.06,
+              "upper_diameter": 38.06
+            },
+            {
+              "height": 20.0,
+              "lower_diameter": 46.0,
+              "upper_diameter": 46.0
+            }
+          ],
+          "clearance": 0.3,
+          "outline": [
+            [
+              0.0,
+              15.4
+            ],
+            [
+              1.0,
+              16.89
+            ],
+            [
+              18.0,
+              16.89
+            ],
+            [
+              19.0,
+              15.9
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              29.78,
+              15.0
+            ],
+            [
+              29.78,
+              18.0
+            ],
+            [
+              30.8,
+              19.03
+            ],
+            [
+              38.0,
+              19.03
+            ],
+            [
+              38.0,
+              17.5
+            ],
+            [
+              41.0,
+              17.5
+            ],
+            [
+              41.0,
+              19.03
+            ],
+            [
+              49.78,
+              19.03
+            ],
+            [
+              49.78,
+              22.4
+            ],
+            [
+              50.4,
+              23.0
+            ],
+            [
+              57.8,
+              23.0
+            ],
+            [
+              61.8,
+              20.0
+            ],
+            [
+              65.8,
+              23.0
+            ],
+            [
+              69.2,
+              23.0
+            ],
+            [
+              69.78,
+              22.4
+            ]
+          ],
+          "hex_length": 11.0,
+          "outline_estimated": true
+        },
+        "length_offset": 33,
+        "diameter_offset": 33,
+        "vendor": "",
+        "coolant": "Flood",
+        "cutting": {
+          "spindle_rpm": 4150.0,
+          "feed": 83.0,
+          "plunge_feed": 33.0,
+          "stepdown": 0.1,
+          "stepover": 0.1
+        },
+        "presets": [
+          {
+            "name": "Stahl",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 83.0,
+              "plunge_feed": 33.0,
+              "stepdown": 0.1,
+              "stepover": 0.1
+            }
+          },
+          {
+            "name": "Aluminium",
+            "cutting": {
+              "spindle_rpm": 4150.0,
+              "feed": 332.0,
+              "plunge_feed": 111.0,
+              "stepdown": 2.0,
+              "stepover": 0.4
+            }
+          }
+        ]
+      }
+    ],
+    "holders": [
+      {
+        "name": "BT30-ER20-70",
+        "description": "BT30 ER20 Spannzangenfutter, Auskraglänge 70, Sechskantmutter ER20-A (gemessen)",
+        "vendor": "",
+        "interface": "BT30",
+        "collet": "ER20",
+        "max_clamp": 13.0,
+        "taper_length": 48.4,
+        "pull_stud_length": 25.0,
+        "nut_wrench": 30.0,
+        "segments": [
+          {
+            "height": 29.78,
+            "lower_diameter": 33.78,
+            "upper_diameter": 33.78
+          },
+          {
+            "height": 20.0,
+            "lower_diameter": 38.06,
+            "upper_diameter": 38.06
+          },
+          {
+            "height": 20.0,
+            "lower_diameter": 46.0,
+            "upper_diameter": 46.0
+          }
+        ],
+        "clearance": 0.3,
+        "outline": [
+          [
+            0.0,
+            15.4
+          ],
+          [
+            1.0,
+            16.89
+          ],
+          [
+            18.0,
+            16.89
+          ],
+          [
+            19.0,
+            15.9
+          ],
+          [
+            19.0,
+            15.0
+          ],
+          [
+            29.78,
+            15.0
+          ],
+          [
+            29.78,
+            18.0
+          ],
+          [
+            30.8,
+            19.03
+          ],
+          [
+            38.0,
+            19.03
+          ],
+          [
+            38.0,
+            17.5
+          ],
+          [
+            41.0,
+            17.5
+          ],
+          [
+            41.0,
+            19.03
+          ],
+          [
+            49.78,
+            19.03
+          ],
+          [
+            49.78,
+            22.4
+          ],
+          [
+            50.4,
+            23.0
+          ],
+          [
+            57.8,
+            23.0
+          ],
+          [
+            61.8,
+            20.0
+          ],
+          [
+            65.8,
+            23.0
+          ],
+          [
+            69.2,
+            23.0
+          ],
+          [
+            69.78,
+            22.4
+          ]
+        ],
+        "hex_length": 11.0,
+        "outline_estimated": true
+      }
+    ]
+  },
+  "post": {
+    "canned_cycles": false,
+    "extension": "tap",
+    "home_xy_at_end": true,
+    "stop_before_first_tool": false,
+    "stop_with_m0": false,
+    "line_numbers": true
+  },
+  "setups": [],
+  "active": 0
+}

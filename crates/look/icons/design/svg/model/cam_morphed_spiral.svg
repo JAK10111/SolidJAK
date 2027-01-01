@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam morphed spiral</title>
+  <path d="M7.00 30.40L32.00 44.80L32.00 55.80L7.00 41.40Z" fill="#b8c3cf"/>
+  <path d="M57.00 30.40L32.00 44.80L32.00 55.80L57.00 41.40Z" fill="#8e9faf"/>
+  <path d="M32.00 16.00L57.00 30.40L32.00 44.80L7.00 30.40Z" fill="#b9ddf8"/>
+  <path d="M32.00 16.00L57.00 30.40L57.00 41.40L32.00 55.80L7.00 41.40L7.00 30.40Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7.00 30.40L32.00 44.80L57.00 30.40" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.00 44.80L32.00 55.80" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.75 30.83L32.64 31.06L32.40 31.33L31.93 31.64L31.37 31.55L30.83 31.44L30.25 31.29L29.61 31.07L28.85 30.73L28.40 30.20L28.82 29.70L29.25 29.22L29.78 28.75L30.47 28.24L31.44 27.63L32.78 27.57L33.95 27.95L35.02 28.34L36.09 28.80L37.24 29.38L38.62 30.20L38.11 31.19L37.22 32.01L36.29 32.77L35.21 33.52L33.83 34.34L31.91 35.27L29.91 34.55L28.24 33.90L26.69 33.21L25.13 32.42L23.41 31.40L22.35 29.99L23.82 28.70L25.18 27.61L26.64 26.59L28.35 25.54L30.57 24.37L33.47 24.23L35.91 25.19L38.03 26.11L40.04 27.11L42.11 28.30L44.51 29.87L43.69 31.76L41.81 33.28L39.97 34.62L37.93 35.91L35.46 37.27L32.15 38.89L28.64 37.63L25.81 36.43L23.27 35.22L20.80 33.86L18.13 32.19L16.12 29.92L18.68 27.82L20.98 26.08L23.35 24.50L26.07 22.94L29.47 21.20" fill="none" stroke="#236ead" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

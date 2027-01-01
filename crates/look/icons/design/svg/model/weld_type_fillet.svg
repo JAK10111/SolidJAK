@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Fillet</title>
+  <path d="M5 45.5L59 45.5L59 55.5L5 55.5Z" fill="#b8c3cf"/>
+  <path d="M5 45.5L59 45.5L59 55.5L5 55.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M26 8.5L38 8.5L38 45.5L26 45.5Z" fill="#b8c3cf"/>
+  <path d="M26 8.5L38 8.5L38 45.5L26 45.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M26 31.5L26 45.5L11 45.5Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M38 31.5L38 45.5L53 45.5Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam flat</title>
+  <path d="M6 40L30 52L30 58L6 46Z" fill="#b8c3cf"/>
+  <path d="M30 52L58 38L58 44L30 58Z" fill="#8e9faf"/>
+  <path d="M6 40L34 26L58 38L30 52Z" fill="#e2e8ef"/>
+  <path d="M20 26L34 19L34 33L20 40Z" fill="#b8c3cf"/>
+  <path d="M34 19L48 26L48 40L34 33Z" fill="#8e9faf"/>
+  <path d="M20 26L34 19L48 26L34 33Z" fill="#b9ddf8"/>
+  <path d="M6 40L30 52L58 38L58 44L30 58L6 46Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20 26L34 19L48 26L48 40M20 26L20 40M20 26L34 33L48 26M34 33L34 47" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25 26.5L34 22M29 29L39 24M34 31L43 26.5" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12 43L22 48M17 40L27 45M44 43L52 39" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

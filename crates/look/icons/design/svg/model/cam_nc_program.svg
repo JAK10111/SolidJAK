@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam nc program</title>
+  <path d="M14 6L40 6L50 16L50 58L14 58L14 6Z" fill="#e2e8ef"/>
+  <path d="M14 6L40 6L50 16L50 58L14 58L14 6Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M40 6L40 16L50 16Z" fill="#b8c3cf"/>
+  <path d="M40 6L40 16L50 16Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M21 20L40 20L40 30L21 30L21 40L43 40L43 50" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Define</title>
+  <path d="M28 6.5L37 6.5A3 3 0 0 1 40 9.5L40 19.5A3 3 0 0 1 37 22.5L28 22.5A3 3 0 0 1 25 19.5L25 9.5A3 3 0 0 1 28 6.5Z" fill="#8e9faf"/>
+  <path d="M28 6.5L37 6.5A3 3 0 0 1 40 9.5L40 19.5A3 3 0 0 1 37 22.5L28 22.5A3 3 0 0 1 25 19.5L25 9.5A3 3 0 0 1 28 6.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M44 6.5L53 6.5A3 3 0 0 1 56 9.5L56 19.5A3 3 0 0 1 53 22.5L44 22.5A3 3 0 0 1 41 19.5L41 9.5A3 3 0 0 1 44 6.5Z" fill="#8e9faf"/>
+  <path d="M44 6.5L53 6.5A3 3 0 0 1 56 9.5L56 19.5A3 3 0 0 1 53 22.5L44 22.5A3 3 0 0 1 41 19.5L41 9.5A3 3 0 0 1 44 6.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 11.5Q7 7.5 11 7.5L22 7.5Q25 7.5 25 10.5L25 15.5L53 15.5Q57 15.5 57 19.5L57 53.5Q57 57.5 53 57.5L11 57.5Q7 57.5 7 53.5Z" fill="#e2e8ef"/>
+  <path d="M7 11.5Q7 7.5 11 7.5L22 7.5Q25 7.5 25 10.5L25 15.5L53 15.5Q57 15.5 57 19.5L57 53.5Q57 57.5 53 57.5L11 57.5Q7 57.5 7 53.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16 50.18L24.46 29.5L49.84 29.5" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M13.18 54.88L14.59 43.6L22.11 46.89Z" fill="#34465b"/>
+  <path d="M32.92 29.5L44.2 29.5L32.92 40.78Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

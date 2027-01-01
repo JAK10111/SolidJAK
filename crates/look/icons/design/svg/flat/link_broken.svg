@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Link Broken</title>
+  <path d="M33.06 48.62L30.23 51.45L27.64 53.43L24.63 54.68L21.39 55.11L18.16 54.68L15.14 53.43L12.55 51.45L10.57 48.86L9.32 45.84L8.89 42.61L9.32 39.37L10.57 36.36L12.55 33.77L15.38 30.94" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M48.62 33.06L51.45 30.23L53.43 27.64L54.68 24.63L55.11 21.39L54.68 18.16L53.43 15.14L51.45 12.55L48.86 10.57L45.84 9.32L42.61 8.89L39.37 9.32L36.36 10.57L33.77 12.55L30.94 15.38" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

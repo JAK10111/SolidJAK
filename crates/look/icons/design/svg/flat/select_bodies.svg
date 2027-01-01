@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Select Bodies</title>
+  <path d="M32 6.61L53.25 18.08L32 29.56L10.75 18.08Z" fill="currentColor"/>
+  <path d="M8.88 21.27L30.12 32.74L30.12 57.39L8.88 45.92Z" fill="currentColor"/>
+  <path d="M55.12 21.27L55.12 45.92L33.88 57.39L33.88 32.74Z" fill="currentColor"/>
+</svg>

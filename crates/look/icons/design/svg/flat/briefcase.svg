@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Briefcase</title>
+  <path d="M10 18.25L54 18.25Q59 18.25 59 23.25L59 34.25L38 34.25L38 31.25L26 31.25L26 34.25L5 34.25L5 23.25Q5 18.25 10 18.25Z" fill="currentColor"/>
+  <path d="M5 38.25L26 38.25L26 42.25L38 42.25L38 38.25L59 38.25L59 52.25Q59 57.25 54 57.25L10 57.25Q5 57.25 5 52.25Z" fill="currentColor"/>
+  <path d="M22 19.25L22 12.25Q22 9.25 25 9.25L39 9.25Q42 9.25 42 12.25L42 19.25" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Constraint Angle</title>
+  <path d="M4.84 39.28L32 54.96L32 59.44L4.84 43.76Z" fill="#b8c3cf"/>
+  <path d="M59.16 39.28L32 54.96L32 59.44L59.16 43.76Z" fill="#8e9faf"/>
+  <path d="M32 23.6L59.16 39.28L32 54.96L4.84 39.28Z" fill="#e2e8ef"/>
+  <path d="M32 23.6L59.16 39.28L59.16 43.76L32 59.44L4.84 43.76L4.84 39.28Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4.84 39.28L32 54.96L59.16 39.28" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 54.96L32 59.44" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 23.6L59.16 39.28L45.58 20.24L18.42 4.56Z" fill="#b8c3cf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M37.85 50.35L38.48 45.12L39.94 39.66L42.17 34.18L45.08 28.9L47.27 25.68" fill="none" stroke="#ffffff" stroke-width="7.65" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M37.85 50.35L38.48 45.12L39.94 39.66L42.17 34.18L45.08 28.9L47.27 25.68" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

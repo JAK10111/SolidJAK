@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Helix</title>
+  <path d="M15.42 9.21L15.42 53.21A18 6 0 0 0 51.42 53.21L51.42 9.21A18 6 0 0 0 15.42 9.21Z" fill="#e2e8ef"/>
+  <path d="M51.42 13.21A18 6 0 0 0 15.42 20.21" fill="none" stroke="#6f879c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M51.42 27.21A18 6 0 0 0 15.42 34.21" fill="none" stroke="#6f879c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M51.42 41.21A18 6 0 0 0 15.42 48.21" fill="none" stroke="#6f879c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.42 6.21A18 6 0 0 0 51.42 13.21" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.42 20.21A18 6 0 0 0 51.42 27.21" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.42 34.21A18 6 0 0 0 51.42 41.21" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.42 48.21A18 6 0 0 0 51.42 55.21" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

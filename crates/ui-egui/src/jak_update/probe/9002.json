@@ -1,0 +1,21 @@
+{
+ "version": 9002,
+ "solidcraft": "0.80.0",
+ "cad": [],
+ "cam": [
+  "2D-Tasche fährt schräger hinein"
+ ],
+ "same_gcode": 5,
+ "files": {
+  "1. Lies mich zuerst.html": {
+   "sha256": "d66419f288af3f7b6b9436c2586a4e7f82ebdb797d091cab1c8c6398f640ec12",
+   "size": 10,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/MacOS/SolidJAK-Installer": {
+   "sha256": "a8076d3d28d21e02012b20eaf7dbf75409a6277134439025f282e368e3305abf",
+   "size": 10,
+   "run": true
+  }
+ }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam trace</title>
+  <path d="M7.00 30.40L32.00 44.80L32.00 55.80L7.00 41.40Z" fill="#b8c3cf"/>
+  <path d="M57.00 30.40L32.00 44.80L32.00 55.80L57.00 41.40Z" fill="#8e9faf"/>
+  <path d="M32.00 16.00L57.00 30.40L32.00 44.80L7.00 30.40Z" fill="#e2e8ef"/>
+  <path d="M32.00 16.00L57.00 30.40L57.00 41.40L32.00 55.80L7.00 41.40L7.00 30.40Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7.00 30.40L32.00 44.80L57.00 30.40" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.00 44.80L32.00 55.80" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24.44 23.24L27.33 23.21L29.35 23.70L30.38 24.75L30.50 26.32L29.97 28.28L29.18 30.38L28.56 32.38L28.53 34.05L29.36 35.21L31.19 35.80L33.92 35.87L37.31 35.57L40.96 35.11L44.44 34.76" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24.50 20.54L24.50 4.00L34.50 4.00L34.50 20.54L29.50 29.54Z" fill="#ffffff"/>
+  <path d="M24.50 20.54L24.50 4.00L34.50 4.00L34.50 20.54L29.50 29.54Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

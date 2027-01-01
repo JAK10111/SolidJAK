@@ -1,0 +1,142 @@
+{
+ "version": 31,
+ "solidcraft": "0.78.0",
+ "cad": [
+  "Updates kommen ohne Zugangscode",
+  "Solid JAK ist frei: kostenlos, mit Quelltext, MIT-Lizenz",
+  "Fehlermeldungen gehen an die Ablage von Solid JAK, nichts an die Rechner von SolidCraft"
+ ],
+ "cam": [
+  "Neu: eigene Fräse eintragen (Verfahrwege, Tisch, Spindel) unter Verwalten, Maschinenbibliothek. Die JAK Fräse bleibt, wie sie ist",
+  "Ohne eingetragene Fräse gibt es keinen G-Code. Wer Solid JAK 30 oder älter benutzt hat, hat die JAK Fräse schon eingetragen",
+  "Bahnen und G-Code sind unverändert"
+ ],
+ "same_gcode": 6,
+ "files": {
+  "1. Lies mich zuerst.html": {
+   "sha256": "1c3bcfd7b81e8a745ea0e1394526c4890a36fe06ab600a09038bd86980e6dbc5",
+   "size": 199144,
+   "run": false
+  },
+  "2. Anleitung.html": {
+   "sha256": "d9f8b52dc39a5f63abfb63e5696a8350782da9c9f822c4b71a8af765cfc18f2b",
+   "size": 22188274,
+   "run": false
+  },
+  "3. Lizenz.txt": {
+   "sha256": "4ca4155064f0bf4f09dcf911347143c5cfff9e107430d2c161d2133b8841a2de",
+   "size": 2891,
+   "run": false
+  },
+  "Lizenzen/ATTRIBUTION.md": {
+   "sha256": "d5724e049061778a97ba8f7ee9cfdd0b36e85e648a45bbbb4158f43418029fa5",
+   "size": 394686,
+   "run": false
+  },
+  "Lizenzen/Bausteine im Installer.txt": {
+   "sha256": "3db34b0c65a0a193afe089f5eec583facb2e8aced2fa47a2e82c11b262d48078",
+   "size": 6991,
+   "run": false
+  },
+  "Lizenzen/LICENSE-APACHE": {
+   "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+   "size": 10174,
+   "run": false
+  },
+  "Lizenzen/LICENSE-MIT": {
+   "sha256": "1a26c1e94401d5d221896c74dd1c58d227edc64516da95aaac6f675567c8af63",
+   "size": 1080,
+   "run": false
+  },
+  "Lizenzen/LIZENZ.txt": {
+   "sha256": "4ca4155064f0bf4f09dcf911347143c5cfff9e107430d2c161d2133b8841a2de",
+   "size": 2891,
+   "run": false
+  },
+  "Lizenzen/NOTICE": {
+   "sha256": "c235005b74ac77ffe06b0c7bcf4dc4ea86f4eb1c40387c5351638d2c9da240d7",
+   "size": 2936,
+   "run": false
+  },
+  "Lizenzen/OFL-Inter.txt": {
+   "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+   "size": 4377,
+   "run": false
+  },
+  "Lizenzen/OFL-Saira.txt": {
+   "sha256": "f2665d4718b452b3818a877191355ac884a6b9b419d35408fe7ee487e9e8f30f",
+   "size": 4386,
+   "run": false
+  },
+  "Lizenzen/THIRD-PARTY-LICENSES.txt": {
+   "sha256": "f2c4fe62e6dfa57add264ebb68fb7ffca32231f293725aa9cc47dc514f7ddd07",
+   "size": 1192395,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/Info.plist": {
+   "sha256": "01d6cf7e0ea4f0360b8c5755658e70b2a1080d683606ffe792efee28e4927c7e",
+   "size": 904,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/MacOS/SolidJAK-Installer": {
+   "sha256": "1aa7232c92dc6bb50a19ea7172924edd752d9a708425efb7c0e0c6037e1930b3",
+   "size": 1329616,
+   "run": true
+  },
+  "Solid JAK installieren.app/Contents/PkgInfo": {
+   "sha256": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+   "size": 8,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/Resources/SolidJAK.icns": {
+   "sha256": "8db17462243415a109aaf62a25f353fd952d2bd789dfe0a8fbf94896c73a3840",
+   "size": 1940436,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/Resources/payload/SHA256SUMS": {
+   "sha256": "521e12b3ce37e8aad4525f2682962ef6ff41f27a8188b867a4a0ef72ab61f52f",
+   "size": 658,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/Resources/payload/Solid JAK.app/Contents/Info.plist": {
+   "sha256": "385bd5841f309b55ca79dd86601ec49eae03badcc1a765c6ef877f2eda934335",
+   "size": 1674,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/Resources/payload/Solid JAK.app/Contents/MacOS/SolidJAK": {
+   "sha256": "bf7692215285a88c56aef51f7f407ee862b90e6400f30f302d96a760ebe1543d",
+   "size": 686991248,
+   "run": true
+  },
+  "Solid JAK installieren.app/Contents/Resources/payload/Solid JAK.app/Contents/MacOS/solidcraft-cli": {
+   "sha256": "6b9fd43fc9dea74b0665583052985f47298ee5cc1b225e9e6550ad388566ab3e",
+   "size": 570179536,
+   "run": true
+  },
+  "Solid JAK installieren.app/Contents/Resources/payload/Solid JAK.app/Contents/PkgInfo": {
+   "sha256": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+   "size": 8,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/Resources/payload/Solid JAK.app/Contents/Resources/Anleitung.html": {
+   "sha256": "d9f8b52dc39a5f63abfb63e5696a8350782da9c9f822c4b71a8af765cfc18f2b",
+   "size": 22188274,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/Resources/payload/Solid JAK.app/Contents/Resources/SolidJAK.icns": {
+   "sha256": "8db17462243415a109aaf62a25f353fd952d2bd789dfe0a8fbf94896c73a3840",
+   "size": 1940436,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/Resources/payload/Solid JAK.app/Contents/_CodeSignature/CodeResources": {
+   "sha256": "12d5a0d7d976fddf46a90fb1317a52a2f653e3b6cb899d0a122d5395560d6742",
+   "size": 2906,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/_CodeSignature/CodeResources": {
+   "sha256": "0ec37a6ce997f26a665ce303248ce218163dc5ed760bbc1149e1a144338f3b5f",
+   "size": 4818,
+   "run": false
+  }
+ }
+}

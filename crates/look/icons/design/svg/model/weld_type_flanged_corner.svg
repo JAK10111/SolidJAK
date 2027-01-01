@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Flanged Corner</title>
+  <path d="M4.5 41L33.5 41L33.5 53L4.5 53Z" fill="#b8c3cf"/>
+  <path d="M4.5 41L33.5 41L33.5 53L4.5 53Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M33.5 11L45.5 11L45.5 53L33.5 53Z" fill="#b8c3cf"/>
+  <path d="M33.5 11L45.5 11L45.5 53L33.5 53Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M45.5 38L45.5 53L59.5 53Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

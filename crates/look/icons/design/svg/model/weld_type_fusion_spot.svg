@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Fusion Spot</title>
+  <path d="M21 28.5Q32 12.5 43 28.5Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4 27.5L43 27.5L43 39.5L4 39.5Z" fill="#b8c3cf"/>
+  <path d="M4 27.5L43 27.5L43 39.5L4 39.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M21 39.5L60 39.5L60 51.5L21 51.5Z" fill="#b8c3cf"/>
+  <path d="M21 39.5L60 39.5L60 51.5L21 51.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23 40.5A9 9 0 1 0 41 40.5A9 9 0 1 0 23 40.5Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Jog</title>
+  <path d="M37 47L60 47" fill="none" stroke="#6f879c" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 5"/>
+  <path d="M9 45L22 45L32 19L55 19" fill="none" stroke="#34465b" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9 45L22 45L32 19L55 19" fill="none" stroke="#e2e8ef" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23.5 41L30.5 23" fill="none" stroke="#328bd3" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

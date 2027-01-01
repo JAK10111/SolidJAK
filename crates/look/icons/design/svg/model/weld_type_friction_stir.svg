@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Friction Stir</title>
+  <path d="M4 23L32 23L32 41L4 41Z" fill="#b8c3cf"/>
+  <path d="M4 23L32 23L32 41L4 41Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 23L60 23L60 41L32 41Z" fill="#b8c3cf"/>
+  <path d="M32 23L60 23L60 41L32 41Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20 32A12 12 0 1 0 44 32A12 12 0 1 0 20 32Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

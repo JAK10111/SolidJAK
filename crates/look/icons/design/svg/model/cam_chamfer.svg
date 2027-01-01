@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam chamfer</title>
+  <path d="M5 31.16L27.18 43.97L27.18 53.99L5 41.18Z" fill="#b8c3cf"/>
+  <path d="M59 31.16L36.82 43.97L36.82 53.99L59 41.18Z" fill="#8e9faf"/>
+  <path d="M27.18 43.97L36.82 43.97L36.82 53.99L27.18 53.99Z" fill="#8e9faf"/>
+  <path d="M32 10.01L54.18 22.81L32 35.62L9.82 22.81Z" fill="#e2e8ef"/>
+  <path d="M9.82 22.81L32 35.62L27.18 43.97L5 31.16Z" fill="#328bd3"/>
+  <path d="M54.18 22.81L59 31.16L36.82 43.97L32 35.62Z" fill="#236ead"/>
+  <path d="M32 35.62L36.82 43.97L27.18 43.97Z" fill="#b9ddf8"/>
+  <path d="M32 10.01L54.18 22.81L32 35.62L9.82 22.81Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9.82 22.81L32 35.62L27.18 43.97L5 31.16Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M54.18 22.81L59 31.16L36.82 43.97L32 35.62Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 35.62L36.82 43.97L27.18 43.97Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M5 31.16L27.18 43.97L27.18 53.99L5 41.18Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M59 31.16L36.82 43.97L36.82 53.99L59 41.18Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M27.18 43.97L36.82 43.97L36.82 53.99L27.18 53.99Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

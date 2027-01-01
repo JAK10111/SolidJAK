@@ -1,0 +1,234 @@
+// SPDX-License-Identifier: MIT
+//! Entries: how the tool goes down into the material at the start of a
+//! cut (docs/cam.md, "Entries, tabs and leads"). A straight plunge needs
+//! a center-cutting end mill; a ramp goes down along the cut back and
+//! forth at a shallow angle, a helix goes down round a circle beside the
+//! cut's start, so that the end mill cuts with its side. Where the helix
+//! does not fit the ramp is taken, and where the ramp has no room either
+//! (a cut shorter than the tool's radius) the plunge.
+
+use std::f64::consts::TAU;
+
+use serde::{Deserialize, Serialize};
+
+use super::path::Path;
+use crate::toolpath::PathBuilder;
+use crate::{CamError, EntryFeeds};
+
+/// How the tool goes down into the material.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Serialize, Deserialize)]
+#[serde(tag = "kind", rename_all = "snake_case")]
+pub enum Entry {
+    /// Straight down at the plunge feed.
+    #[default]
+    Plunge,
+    /// Down along the cut, back and forth, at `angle` degrees from the
+    /// horizontal.
+    Ramp { angle: f64 },
+    /// Down round a helix of the tool center's `radius` (mm) at `angle`
+    /// degrees, ending at the start of the cut; then once round at the
+    /// depth.
+    Helix { radius: f64, angle: f64 },
+}
+
+fn angle_ok(a: f64) -> bool {
+    a.is_finite() && a > 0.0 && a < 90.0
+}
+
+impl Entry {
+    pub fn validate(&self) -> Result<(), CamError> {
+        match *self {
+            Entry::Plunge => Ok(()),
+            Entry::Ramp { angle } => {
+                if angle_ok(angle) {
+                    Ok(())
+                } else {
+                    Err(CamError::new(
+                        "The ramp angle must be more than 0 and less than 90 degrees.",
+                    ))
+                }
+            }
+            Entry::Helix { radius, angle } => {
+                if !(radius.is_finite() && radius > 0.0) {
+                    return Err(CamError::new("The helix radius must be more than zero."));
+                }
+                if !angle_ok(angle) {
+                    return Err(CamError::new(
+                        "The helix angle must be more than 0 and less than 90 degrees.",
+                    ));
+                }
+                Ok(())
+            }
+        }
+    }
+}
+
+/// The entry an operation made in the end.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum EntryUsed {
+    Plunge,
+    Ramp,
+    Helix,
+}
+
+/// Where an entry may go.
+pub(crate) struct EntrySpace<'a> {
+    /// Whether the tool center may run round the circle (center, radius)
+    /// without cutting what must stay.
+    pub helix_fits: &'a (dyn Fn([f64; 2], f64) -> bool + Sync),
+    /// The shortest stretch of the cut a ramp may run along (mm).
+    pub min_ramp: f64,
+    /// The most a helix goes down in one turn (Adaptive Clearing's
+    /// Maximum Ramp Stepdown, mm): a wider helix turns at a shallower
+    /// angle ([`helix_angle`]); none, the angle alone. A ramp taken where
+    /// the helix does not fit keeps the operation's angle.
+    pub max_helix_step: Option<f64>,
+}
+
+/// The angle (degrees) of a helix of the tool center's `radius` that is no
+/// steeper than `angle` and goes down at most `max_step` a turn (Maximum
+/// Ramp Stepdown): `atan(max_step / (2 pi radius))` where that is
+/// shallower.
+pub(crate) fn helix_angle(angle: f64, radius: f64, max_step: Option<f64>) -> f64 {
+    match max_step {
+        Some(step) if radius > 0.0 && step > 0.0 => {
+            angle.min((step / (TAU * radius)).atan().to_degrees())
+        }
+        _ => angle,
+    }
+}
+
+/// Takes the tool from where it is, above the start of `path` and at or
+/// above `top` (the material's top there), down to `z` at the start of
+/// `path`: a plunge is one straight move at the plunge feed; a ramp or a
+/// helix first comes down to `top` in a straight line at it, then goes
+/// down at the ramp feed.
+pub(crate) fn enter(
+    b: &mut PathBuilder,
+    entry: &Entry,
+    path: &Path,
+    top: f64,
+    z: f64,
+    feeds: EntryFeeds,
+    space: &EntrySpace,
+) -> EntryUsed {
+    let feed = feeds.plunge;
+    let here = b.at().expect("the tool is placed");
+    let start = path.start().unwrap_or([here[0], here[1]]);
+    let depth = top - z;
+    if depth <= 1e-9 {
+        b.line([start[0], start[1], z], feed);
+        return EntryUsed::Plunge;
+    }
+    let down_to_top = |b: &mut PathBuilder| {
+        if here[2] > top + 1e-9 {
+            b.line([start[0], start[1], top], feed);
+        }
+    };
+    let ramp_angle = match *entry {
+        Entry::Plunge => None,
+        Entry::Ramp { angle } => Some(angle),
+        Entry::Helix { radius, angle } => {
+            if let Some((center, ccw)) = helix_center(path, start, radius, space) {
+                Helix {
+                    center,
+                    radius,
+                    angle: helix_angle(angle, radius, space.max_helix_step),
+                    ccw,
+                }
+                .cut(b, start, top, z, feeds);
+                return EntryUsed::Helix;
+            }
+            Some(angle)
+        }
+    };
+    if let Some(angle) = ramp_angle {
+        let total = path.length();
+        let horizontal = depth / angle.to_radians().tan();
+        let leg = total.min(horizontal / 2.0);
+        if leg >= space.min_ramp && leg > 1e-6 {
+            down_to_top(b);
+            let legs = ((horizontal / (2.0 * leg)) - 1e-9).ceil().max(1.0) as usize;
+            let forward = path.slice(0.0, leg);
+            let back = forward.reversed();
+            for i in 0..legs {
+                let z0 = top - depth * (2 * i) as f64 / (2 * legs) as f64;
+                let z1 = top - depth * (2 * i + 1) as f64 / (2 * legs) as f64;
+                let z2 = if i + 1 == legs {
+                    z
+                } else {
+                    top - depth * (2 * i + 2) as f64 / (2 * legs) as f64
+                };
+                forward.cut(b, z0, z1, feeds.ramp);
+                back.cut(b, z1, z2, feeds.ramp);
+            }
+            return EntryUsed::Ramp;
+        }
+    }
+    b.line([start[0], start[1], z], feed);
+    EntryUsed::Plunge
+}
+
+/// A helix of the tool center round `center`.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub(crate) struct Helix {
+    pub center: [f64; 2],
+    pub radius: f64,
+    /// Degrees from the horizontal.
+    pub angle: f64,
+    pub ccw: bool,
+}
+
+impl Helix {
+    /// From where the tool is, above `start` (a point of the circle):
+    /// straight down to `top`, round and down to `z` in whole turns no
+    /// steeper than the angle, then once round at `z` (the turns leave a
+    /// slope on the floor). Straight down at the plunge feed, round at
+    /// the ramp feed.
+    pub(crate) fn cut(
+        &self,
+        b: &mut PathBuilder,
+        start: [f64; 2],
+        top: f64,
+        z: f64,
+        feeds: EntryFeeds,
+    ) {
+        let here = b.at().expect("the tool is placed");
+        if here[2] > top + 1e-9 {
+            b.line([start[0], start[1], top], feeds.plunge);
+        }
+        let feed = feeds.ramp;
+        let depth = (top - z).max(0.0);
+        let pitch = TAU * self.radius * self.angle.to_radians().tan();
+        let turns = ((depth / pitch) - 1e-9).ceil().max(1.0) as usize;
+        for i in 1..=turns {
+            let zi = if i == turns {
+                z
+            } else {
+                top - depth * i as f64 / turns as f64
+            };
+            b.arc([start[0], start[1], zi], self.center, self.ccw, feed);
+        }
+        b.arc([start[0], start[1], z], self.center, self.ccw, feed);
+    }
+}
+
+/// The center of a helix through `start`, tangent to the path there, on
+/// whichever side it fits; with whether it runs counter-clockwise.
+pub(crate) fn helix_center(
+    path: &Path,
+    start: [f64; 2],
+    radius: f64,
+    space: &EntrySpace,
+) -> Option<([f64; 2], bool)> {
+    let t = path.tangent_at(0.0);
+    let left = [-t[1], t[0]];
+    for (n, ccw) in [(left, true), ([-left[0], -left[1]], false)] {
+        let c = [start[0] + radius * n[0], start[1] + radius * n[1]];
+        if (space.helix_fits)(c, radius) {
+            return Some((c, ccw));
+        }
+    }
+    None
+}
+

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Drag Scope Active</title>
+  <path d="M8.5 55.98L13.5 46.98L35.5 46.98L40.5 55.98Z" fill="#8e9faf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29.38 39.8A6 6 0 0 1 17.62 42.16L12.62 17.16A6 6 0 0 1 24.38 14.8Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M19.01 20.95A5 5 0 0 1 17.99 11.01L46.99 8.01A5 5 0 0 1 48.01 17.95Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M19.5 40.98A4 4 0 1 0 27.5 40.98A4 4 0 1 0 19.5 40.98Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14.5 15.98A4 4 0 1 0 22.5 15.98A4 4 0 1 0 14.5 15.98Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M48.5 17.98L48.5 23.98" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M41.5 32.98L41.5 25.98L48.5 23.98L55.5 25.98L55.5 32.98" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

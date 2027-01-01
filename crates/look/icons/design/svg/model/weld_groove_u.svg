@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Groove U</title>
+  <path d="M5 13.5L16 13.5L16.27 19.16L17.07 24.6L18.36 29.61L20.1 34.01L22.22 37.61L24.64 40.29L27.27 41.94L30 42.5L30 50.5L5 50.5Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M59 13.5L48 13.5L47.73 19.16L46.93 24.6L45.64 29.61L43.9 34.01L41.78 37.61L39.36 40.29L36.73 41.94L34 42.5L34 50.5L59 50.5Z" fill="#b8c3cf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16 13.5L16.27 19.16L17.07 24.6L18.36 29.61L20.1 34.01L22.22 37.61L24.64 40.29L27.27 41.94L30 42.5L30 50.5L34 50.5L34 42.5L36.73 41.94L39.36 40.29L41.78 37.61L43.9 34.01L45.64 29.61L46.93 24.6L47.73 19.16L48 13.5Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

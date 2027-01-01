@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Sketch3D</title>
+  <path d="M4.5 44.8L32.5 30.8L59.5 44.8L31.5 59.8Z" fill="none" stroke="#6f879c" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 5"/>
+  <path d="M14.5 44.8L32.5 52.8L32.5 20.8L52.5 9.8" fill="none" stroke="#ffffff" stroke-width="7.65" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14.5 44.8L32.5 52.8L32.5 20.8L52.5 9.8" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="14.5" cy="44.8" r="7" fill="#ffffff"/>
+  <circle cx="14.5" cy="44.8" r="4.6" fill="#236ead"/>
+  <circle cx="52.5" cy="9.8" r="7" fill="#ffffff"/>
+  <circle cx="52.5" cy="9.8" r="4.6" fill="#236ead"/>
+</svg>

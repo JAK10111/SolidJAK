@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam bore</title>
+  <path d="M7 32.57L32 47L32 56.28L7 41.85Z" fill="#b8c3cf"/>
+  <path d="M57 32.57L32 47L32 56.28L57 41.85Z" fill="#8e9faf"/>
+  <path d="M32 18.14L57 32.57L32 47L7 32.57Z" fill="#e2e8ef"/>
+  <path d="M32 18.14L57 32.57L57 41.85L32 56.28L7 41.85L7 32.57Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 32.57L32 47L57 32.57" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 47L32 56.28" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M21.9 32.57A10.1 5.83 0 1 0 42.1 32.57A10.1 5.83 0 1 0 21.9 32.57Z" fill="#328bd3"/>
+  <path d="M21.9 32.57A10.1 5.83 0 1 0 42.1 32.57A10.1 5.83 0 1 0 21.9 32.57Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23.92 36.57A8.08 4.67 0 1 0 40.08 36.57A8.08 4.67 0 1 0 23.92 36.57Z" fill="#b9ddf8"/>
+  <path d="M21.9 8.57A10.1 5.83 0 0 0 42.1 8.57" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M21.9 17.57A10.1 5.83 0 0 0 42.1 17.57" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M21.9 26.57A10.1 5.83 0 0 0 42.1 26.57" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M42.1 26.57L41.11 29.87" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M39.1 36.57L37.09 27.62L45.71 30.2Z" fill="#236ead"/>
+</svg>

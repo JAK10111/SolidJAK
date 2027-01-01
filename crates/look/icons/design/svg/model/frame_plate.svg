@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Frame Plate</title>
+  <path d="M5 29.92L32 45.51L32 49.67L5 34.08Z" fill="#b8c3cf"/>
+  <path d="M59 29.92L32 45.51L32 49.67L59 34.08Z" fill="#8e9faf"/>
+  <path d="M32 14.33L59 29.92L32 45.51L5 29.92Z" fill="#b9ddf8"/>
+  <path d="M32 14.33L59 29.92L59 34.08L32 49.67L5 34.08L5 29.92Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M5 29.92L32 45.51L59 29.92" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 45.51L32 49.67" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M28 20.05A4 2.4 0 1 0 36 20.05A4 2.4 0 1 0 28 20.05Z" fill="#34465b"/>
+  <path d="M10.9 29.92A4 2.4 0 1 0 18.9 29.92A4 2.4 0 1 0 10.9 29.92Z" fill="#34465b"/>
+  <path d="M45.1 29.92A4 2.4 0 1 0 53.1 29.92A4 2.4 0 1 0 45.1 29.92Z" fill="#34465b"/>
+  <path d="M28 39.79A4 2.4 0 1 0 36 39.79A4 2.4 0 1 0 28 39.79Z" fill="#34465b"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Tspline Split Crosswise</title>
+  <path d="M6 9L26 9L26 55L6 55Z" fill="#e2e8ef"/>
+  <path d="M6 9L26 9L26 55L6 55Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M38 9L58 9L58 55L38 55Z" fill="#b8c3cf"/>
+  <path d="M38 9L58 9L58 55L38 55Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 5L32 59" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

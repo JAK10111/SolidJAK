@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Corner Mitre</title>
+  <path d="M24 7L57 7L57 22L39 22Z" fill="currentColor"/>
+  <path d="M7 24L22 39L22 57L7 57Z" fill="currentColor"/>
+  <path d="M7 7L19.5 7L34.5 22L34.5 22L22 22L22 34.5L7 19.5Z" fill="currentColor"/>
+</svg>

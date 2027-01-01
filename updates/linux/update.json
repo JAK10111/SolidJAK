@@ -1,0 +1,23 @@
+{
+ "version": 31,
+ "solidcraft": "0.78.0",
+ "cad": [
+  "Updates kommen ohne Zugangscode",
+  "Solid JAK ist frei: kostenlos, mit Quelltext, MIT-Lizenz",
+  "Fehlermeldungen gehen an die Ablage von Solid JAK, nichts an die Rechner von SolidCraft"
+ ],
+ "cam": [
+  "Neu: eigene Fräse eintragen (Verfahrwege, Tisch, Spindel) unter Verwalten, Maschinenbibliothek. Die JAK Fräse bleibt, wie sie ist",
+  "Ohne eingetragene Fräse gibt es keinen G-Code. Wer Solid JAK 30 oder älter benutzt hat, hat die JAK Fräse schon eingetragen",
+  "Bahnen und G-Code sind unverändert"
+ ],
+ "same_gcode": 6,
+ "system": "linux",
+ "files": {
+  "Solid JAK installieren": {
+   "sha256": "16e7eff00811426a0be3a80edb8339ae0841725d672748afd9e7e22f2278f701",
+   "size": 498404523,
+   "run": true
+  }
+ }
+}

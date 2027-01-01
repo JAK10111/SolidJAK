@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Gusset Side Positive</title>
+  <path d="M21.69 12L42.69 12A1.5 1.5 0 0 1 44.19 13.5L44.19 50.5A1.5 1.5 0 0 1 42.69 52L21.69 52A1.5 1.5 0 0 1 20.19 50.5L20.19 13.5A1.5 1.5 0 0 1 21.69 12Z" fill="#b9ddf8" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M19.19 3L19.19 61" fill="none" stroke="#6f879c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+</svg>

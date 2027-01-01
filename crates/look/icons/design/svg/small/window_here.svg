@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Window Here</title>
+  <path d="M11 9L53 9A5 5 0 0 1 58 14L58 50A5 5 0 0 1 53 55L11 55A5 5 0 0 1 6 50L6 14A5 5 0 0 1 11 9Z" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M6 25L58 25" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

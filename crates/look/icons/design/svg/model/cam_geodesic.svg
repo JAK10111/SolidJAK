@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam geodesic</title>
+  <path d="M7.00 30.40L32.00 44.80L32.00 55.80L7.00 41.40Z" fill="#b8c3cf"/>
+  <path d="M57.00 30.40L32.00 44.80L32.00 55.80L57.00 41.40Z" fill="#8e9faf"/>
+  <path d="M32.00 16.00L57.00 30.40L32.00 44.80L7.00 30.40Z" fill="#b9ddf8"/>
+  <path d="M32.00 16.00L57.00 30.40L57.00 41.40L32.00 55.80L7.00 41.40L7.00 30.40Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7.00 30.40L32.00 44.80L57.00 30.40" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.00 44.80L32.00 55.80" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M47.50 24.93L45.67 25.87L43.66 26.69L41.51 27.38L39.24 27.92L36.88 28.31L34.45 28.55L32.00 28.63L29.55 28.55L27.12 28.31L24.76 27.92L22.49 27.38L20.34 26.69L18.33 25.87L16.50 24.93 M53.00 28.10L50.52 29.37L47.80 30.48L44.89 31.41L41.81 32.15L38.61 32.68L35.33 33.00L32.00 33.11L28.67 33.00L25.39 32.68L22.19 32.15L19.11 31.41L16.20 30.48L13.48 29.37L11.00 28.10" fill="none" stroke="#236ead" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M41.50 21.47L40.38 22.05L39.15 22.55L37.83 22.97L36.44 23.30L34.99 23.54L33.50 23.69L32.00 23.74L30.50 23.69L29.01 23.54L27.56 23.30L26.17 22.97L24.85 22.55L23.62 22.05L22.50 21.47" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

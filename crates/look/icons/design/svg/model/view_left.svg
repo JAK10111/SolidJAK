@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>View Left</title>
+  <path d="M29.03 30.29L10.36 41.06L10.36 19.51L29.03 8.73Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16.3 22.94L34.97 33.72L34.97 55.28L16.3 44.5Z" fill="#b8c3cf"/>
+  <path d="M53.64 22.94L34.97 33.72L34.97 55.28L53.64 44.5Z" fill="#8e9faf"/>
+  <path d="M34.97 12.16L53.64 22.94L34.97 33.72L16.3 22.94Z" fill="#e2e8ef"/>
+  <path d="M34.97 12.16L53.64 22.94L53.64 44.5L34.97 55.28L16.3 44.5L16.3 22.94Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16.3 22.94L34.97 33.72L53.64 22.94" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M34.97 33.72L34.97 55.28" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Update</title>
+  <path d="M17.1 23.4L32 32L32 49.2L17.1 40.6Z" fill="#b8c3cf"/>
+  <path d="M46.9 23.4L32 32L32 49.2L46.9 40.6Z" fill="#8e9faf"/>
+  <path d="M32 14.8L46.9 23.4L32 32L17.1 23.4Z" fill="#e2e8ef"/>
+  <path d="M32 14.8L46.9 23.4L46.9 40.6L32 49.2L17.1 40.6L17.1 23.4Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17.1 23.4L32 32L46.9 23.4" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 32L32 49.2" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M43.74 9.93A25 25 0 0 1 48.73 50.58" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M35.79 5.7L49.67 5.15L43.1 17.52Z" fill="#236ead"/>
+  <path d="M20.26 54.07A25 25 0 0 1 15.27 13.42" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M28.21 58.3L14.33 58.85L20.9 46.48Z" fill="#236ead"/>
+</svg>

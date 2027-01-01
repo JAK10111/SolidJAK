@@ -1,0 +1,21 @@
+{
+ "version": 9001,
+ "solidcraft": "0.80.0",
+ "cad": [
+  "Neue Rundung an Kanten"
+ ],
+ "cam": [],
+ "same_gcode": 6,
+ "files": {
+  "1. Lies mich zuerst.html": {
+   "sha256": "cff66155ef273268cf993070a854ac776a7210d4f8ab02465cac6e58dca3e1b8",
+   "size": 10,
+   "run": false
+  },
+  "Solid JAK installieren.app/Contents/MacOS/SolidJAK-Installer": {
+   "sha256": "a8076d3d28d21e02012b20eaf7dbf75409a6277134439025f282e368e3305abf",
+   "size": 10,
+   "run": true
+  }
+ }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam contour</title>
+  <path d="M5 31.89L32 16.31L59 31.89" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14.53 24.56L32 34.64L32 45.65L14.53 35.56Z" fill="#b8c3cf"/>
+  <path d="M49.47 24.56L32 34.64L32 45.65L49.47 35.56Z" fill="#8e9faf"/>
+  <path d="M32 14.47L49.47 24.56L32 34.64L14.53 24.56Z" fill="#e2e8ef"/>
+  <path d="M32 14.47L49.47 24.56L49.47 35.56L32 45.65L14.53 35.56L14.53 24.56Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14.53 24.56L32 34.64L49.47 24.56" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 34.64L32 45.65" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M59 31.89L32 47.48L5 31.89" fill="none" stroke="#ffffff" stroke-width="6.65" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M59 31.89L32 47.48L5 31.89" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

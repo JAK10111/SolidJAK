@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Section</title>
+  <path d="M4.86 16.87L23.57 27.67L23.57 56.83L4.86 46.03Z" fill="#b8c3cf"/>
+  <path d="M49.76 12.55L23.57 27.67L23.57 56.83L49.76 41.71Z" fill="#328bd3"/>
+  <path d="M31.05 1.75L49.76 12.55L23.57 27.67L4.86 16.87Z" fill="#e2e8ef"/>
+  <path d="M31.05 1.75L49.76 12.55L49.76 41.71L23.57 56.83L4.86 46.03L4.86 16.87Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4.86 16.87L23.57 27.67L49.76 12.55" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23.57 27.67L23.57 56.83" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M53.5 14.71L59.11 17.95L59.11 47.11L32.92 62.23L27.31 58.99" fill="none" stroke="#6f879c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 4.8"/>
+</svg>

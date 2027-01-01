@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld State Tight</title>
+  <path d="M5 7L59 7L59 22L5 22Z" fill="#b8c3cf"/>
+  <path d="M5 7L59 7L59 22L5 22Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M5 42L59 42L59 57L5 57Z" fill="#b8c3cf"/>
+  <path d="M5 42L59 42L59 57L5 57Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M13 22L51 22Q30 32 51 42L13 42Q34 32 13 22Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

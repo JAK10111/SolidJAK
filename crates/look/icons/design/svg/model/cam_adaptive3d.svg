@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam adaptive 3d</title>
+  <path d="M7 27.88L32 42.31L32 52.55L7 38.12Z" fill="#b8c3cf"/>
+  <path d="M57 27.88L32 42.31L32 52.55L57 38.12Z" fill="#8e9faf"/>
+  <path d="M32 13.45L57 27.88L32 42.31L7 27.88Z" fill="#e2e8ef"/>
+  <path d="M32 13.45L57 27.88L57 38.12L32 52.55L7 38.12L7 27.88Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 27.88L32 42.31L57 27.88M32 42.31L32 52.55" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 18.5L50 28.9L32 39.3L14 28.9Z" fill="#b9ddf8"/>
+  <path d="M18 27.5C20 23 25 24 24 27C23 30 28 31 30 27C32 23 37 24 36 27C35 30 40 31 42 27C44 23 48 25 46 29" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

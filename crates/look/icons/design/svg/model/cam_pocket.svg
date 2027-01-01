@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam pocket</title>
+  <path d="M32 18.64L45.5 26.43L45.5 37.57L32 29.77Z" fill="#b8c3cf"/>
+  <path d="M32 18.64L45.5 26.43L45.5 37.57L32 29.77Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M18.5 26.43L32 18.64L32 29.77L18.5 37.57Z" fill="#8e9faf"/>
+  <path d="M18.5 26.43L32 18.64L32 29.77L18.5 37.57Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M59 26.43L32 42.02L32 53.16L59 37.57Z" fill="#8e9faf"/>
+  <path d="M59 26.43L32 42.02L32 53.16L59 37.57Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 42.02L5 26.43L5 37.57L32 53.16Z" fill="#b8c3cf"/>
+  <path d="M32 42.02L5 26.43L5 37.57L32 53.16Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 10.84L59 26.43L32 42.02L5 26.43ZM32 18.64L45.5 26.43L32 34.23L18.5 26.43Z" fill="#e2e8ef" fill-rule="evenodd"/>
+  <path d="M32 10.84L59 26.43L32 42.02L5 26.43ZM32 18.64L45.5 26.43L32 34.23L18.5 26.43Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill-rule="evenodd"/>
+  <path d="M32 18.64L45.5 26.43L45.5 33.11L32 25.32Z" fill="#328bd3"/>
+  <path d="M32 18.64L18.5 26.43L18.5 33.11L32 25.32Z" fill="#236ead"/>
+  <path d="M32 25.32L45.5 33.11L32 40.91L18.5 33.11Z" fill="#b9ddf8"/>
+  <path d="M32 18.64L45.5 26.43L32 34.23L18.5 26.43Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M45.5 33.11L32 25.32L18.5 33.11" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 18.64L32 25.32" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

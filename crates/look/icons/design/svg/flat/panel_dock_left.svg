@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Panel Dock Left</title>
+  <path d="M36 32L46 25L46 39Z" fill="currentColor"/>
+  <path d="M11 9L53 9A5 5 0 0 1 58 14L58 50A5 5 0 0 1 53 55L11 55A5 5 0 0 1 6 50L6 14A5 5 0 0 1 11 9Z" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16 18L25 18A2 2 0 0 1 27 20L27 44A2 2 0 0 1 25 46L16 46A2 2 0 0 1 14 44L14 20A2 2 0 0 1 16 18Z" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Plane Square To Line</title>
+  <path d="M6 46.36L27 33.36L58 44.36L36 59.36Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 4.6"/>
+  <path d="M32 45.36L32 5.36" fill="none" stroke="#34465b" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 36.36L40 39.36L40 47.36" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="32" cy="46.36" r="4.2" fill="#34465b"/>
+</svg>

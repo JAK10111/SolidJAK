@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam face</title>
+  <path d="M7 27.36L32 41.79L32 51.07L7 36.64Z" fill="#b8c3cf"/>
+  <path d="M57 27.36L32 41.79L32 51.07L57 36.64Z" fill="#8e9faf"/>
+  <path d="M32 12.93L57 27.36L32 41.79L7 27.36Z" fill="#b9ddf8"/>
+  <path d="M32 12.93L57 27.36L57 36.64L32 51.07L7 36.64L7 27.36Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 27.36L32 41.79L57 27.36" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 41.79L32 51.07" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24.86 13.96L55.21 31.48L49.86 34.58L19.5 17.05L14.14 20.14L44.5 37.67L39.14 40.76L8.79 23.24" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

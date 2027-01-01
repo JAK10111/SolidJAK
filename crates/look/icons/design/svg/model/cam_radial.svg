@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam radial</title>
+  <path d="M7 32L32 46L32 55L7 41Z" fill="#b8c3cf"/>
+  <path d="M57 32L32 46L32 55L57 41Z" fill="#8e9faf"/>
+  <path d="M7 32C10 20 22 14 32 14C42 14 54 20 57 32L32 46Z" fill="#b9ddf8"/>
+  <path d="M7 32C10 20 22 14 32 14C42 14 54 20 57 32L57 41L32 55L7 41Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 32L32 46L57 32M32 46L32 55" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 29L32 17M32 29L45 22M32 29L48 31M32 29L19 22M32 29L16 31M32 29L32 40" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="29" r="2.6" fill="#236ead"/>
+</svg>

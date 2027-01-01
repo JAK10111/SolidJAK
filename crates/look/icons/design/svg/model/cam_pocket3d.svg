@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam pocket 3d</title>
+  <path d="M7 27.88L32 42.31L32 52.55L7 38.12Z" fill="#b8c3cf"/>
+  <path d="M57 27.88L32 42.31L32 52.55L57 38.12Z" fill="#8e9faf"/>
+  <path d="M32 13.45L57 27.88L32 42.31L7 27.88Z" fill="#e2e8ef"/>
+  <path d="M32 13.45L57 27.88L57 38.12L32 52.55L7 38.12L7 27.88Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 27.88L32 42.31L57 27.88M32 42.31L32 52.55" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 17L52 28.5L32 40L12 28.5Z" fill="#b9ddf8"/>
+  <path d="M32 20.5L46 28.5L32 36.5L18 28.5Z" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 25L38.5 28.5L32 32L25.5 28.5Z" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

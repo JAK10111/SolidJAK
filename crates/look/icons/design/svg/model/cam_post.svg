@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam post</title>
+  <path d="M7.64 6L31.64 6L41.64 16L41.64 58L7.64 58L7.64 6Z" fill="#e2e8ef"/>
+  <path d="M7.64 6L31.64 6L41.64 16L41.64 58L7.64 58L7.64 6Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M31.64 6L31.64 16L41.64 16Z" fill="#b8c3cf"/>
+  <path d="M31.64 6L31.64 16L41.64 16Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14.64 22L31.64 22L31.64 32L14.64 32L14.64 42L29.64 42" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M27.64 47L48.64 47" fill="none" stroke="#236ead" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M57.64 47L47.64 53L47.64 41Z" fill="#236ead"/>
+</svg>

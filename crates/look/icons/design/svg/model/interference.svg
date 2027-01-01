@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Interference</title>
+  <path d="M6.78 19.68L28.12 32L28.12 54.4L6.78 42.08Z" fill="#b8c3cf"/>
+  <path d="M47.52 20.8L28.12 32L28.12 54.4L47.52 43.2Z" fill="#8e9faf"/>
+  <path d="M26.18 8.48L47.52 20.8L28.12 32L6.78 19.68Z" fill="#e2e8ef"/>
+  <path d="M26.18 8.48L47.52 20.8L47.52 43.2L28.12 54.4L6.78 42.08L6.78 19.68Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M6.78 19.68L28.12 32L47.52 20.8" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M28.12 32L28.12 54.4" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M18.42 25.28L29.09 31.44L29.09 49.36L18.42 43.2Z" fill="#328bd3"/>
+  <path d="M46.55 21.36L29.09 31.44L29.09 49.36L46.55 39.28Z" fill="#236ead"/>
+  <path d="M35.88 15.2L46.55 21.36L29.09 31.44L18.42 25.28Z" fill="#b9ddf8"/>
+  <path d="M35.88 15.2L46.55 21.36L46.55 39.28L29.09 49.36L18.42 43.2L18.42 25.28Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M18.42 25.28L29.09 31.44L46.55 21.36" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29.09 31.44L29.09 49.36" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29.09 31.44L39.76 37.6L39.76 55.52L29.09 49.36Z" fill="#b8c3cf"/>
+  <path d="M57.22 27.52L39.76 37.6L39.76 55.52L57.22 45.44Z" fill="#8e9faf"/>
+  <path d="M46.55 21.36L57.22 27.52L39.76 37.6L29.09 31.44Z" fill="#e2e8ef"/>
+  <path d="M46.55 21.36L57.22 27.52L57.22 45.44L39.76 55.52L29.09 49.36L29.09 31.44Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29.09 31.44L39.76 37.6L57.22 27.52" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M39.76 37.6L39.76 55.52" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

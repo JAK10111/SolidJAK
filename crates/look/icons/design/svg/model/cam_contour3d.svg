@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam contour 3D</title>
+  <path d="M7 34L32 48L32 56L7 42Z" fill="#b8c3cf"/>
+  <path d="M57 34L32 48L32 56L57 42Z" fill="#8e9faf"/>
+  <path d="M7 34L32 48L57 34L32 20Z" fill="#e2e8ef"/>
+  <path d="M20 31L32 38L44 31L44 16L32 9L20 16Z" fill="#b9ddf8"/>
+  <path d="M7 34L32 48L57 34L32 20ZM7 34L7 42L32 56L57 42L57 34M32 48L32 56" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20 16L32 9L44 16L44 31L32 38L20 31ZM32 23L32 38M20 16L32 23L44 16" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16 31L32 41L48 31M16 24L32 34L48 24M16 17L32 27L48 17" fill="none" stroke="#236ead" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

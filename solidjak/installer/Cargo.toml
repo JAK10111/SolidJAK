@@ -1,0 +1,43 @@
+[package]
+name = "solidjak-installer"
+version = "31.0.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT OR Apache-2.0"
+publish = false
+
+# Ein eigenes kleines Programm: der große Arbeitsbereich und seine Cargo.lock bleiben davon frei.
+[workspace]
+
+[dependencies]
+sha2 = "0.10"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+serde_json = "1"
+tao = "0.38"
+wry = "0.58"
+
+[target.'cfg(not(target_os = "macos"))'.dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
+
+# Gezeichnet wird mit dem, was jedes System mitbringt: Windows mit Direct3D 12 (geht auch ohne
+# Grafiktreiber), Linux mit OpenGL.
+[target.'cfg(windows)'.dependencies]
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "wgpu_no_default_features"] }
+wgpu = { version = "30", default-features = false, features = ["std", "wgsl", "dx12"] }
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Storage_FileSystem", "Win32_System_Com", "Win32_System_Threading", "Win32_UI_Shell", "Win32_UI_Shell_Common"] }
+windows-registry = "0.6"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

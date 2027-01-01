@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Groove</title>
+  <path d="M4 20L15 20L31 55L4 55Z" fill="#b8c3cf"/>
+  <path d="M4 20L15 20L31 55L4 55Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M60 20L49 20L33 55L60 55Z" fill="#b8c3cf"/>
+  <path d="M60 20L49 20L33 55L60 55Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15 20Q32 9 49 20L33 55L31 55Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

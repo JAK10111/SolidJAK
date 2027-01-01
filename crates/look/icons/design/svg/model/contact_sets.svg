@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Contact Sets</title>
+  <path d="M3.84 24.4L17 32L17 47.2L3.84 39.6Z" fill="#b8c3cf"/>
+  <path d="M30.16 24.4L17 32L17 47.2L30.16 39.6Z" fill="#328bd3"/>
+  <path d="M17 16.8L30.16 24.4L17 32L3.84 24.4Z" fill="#e2e8ef"/>
+  <path d="M17 16.8L30.16 24.4L30.16 39.6L17 47.2L3.84 39.6L3.84 24.4Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M3.84 24.4L17 32L30.16 24.4" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17 32L17 47.2" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M33.84 24.4L47 32L47 47.2L33.84 39.6Z" fill="#328bd3"/>
+  <path d="M60.16 24.4L47 32L47 47.2L60.16 39.6Z" fill="#8e9faf"/>
+  <path d="M47 16.8L60.16 24.4L47 32L33.84 24.4Z" fill="#e2e8ef"/>
+  <path d="M47 16.8L60.16 24.4L60.16 39.6L47 47.2L33.84 39.6L33.84 24.4Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M33.84 24.4L47 32L60.16 24.4" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M47 32L47 47.2" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Frame Cope</title>
+  <path d="M10 25.5L10 49.5A22 9 0 0 0 54 49.5L54 25.5Q54 13.5 48 5.5Q34 7.5 10 25.5Z" fill="#b8c3cf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M10 25.5Q34 7.5 48 5.5Q54 13.5 54 25.5C50 43.5 18 45.5 10 25.5Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20 25.5Q34 16.5 43 14.5Q46 19.5 45 25.5C40 33.5 25 34.5 20 25.5Z" fill="#8e9faf" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M10 25.5C18 45.5 50 43.5 54 25.5" fill="none" stroke="#ffffff" stroke-width="7.65" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M10 25.5C18 45.5 50 43.5 54 25.5" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

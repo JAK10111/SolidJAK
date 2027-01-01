@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Window Other</title>
+  <path d="M32 11L6 11L6 54L51 54L51 38" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29 35L48 16" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M57 6.5L55.5 26L37.5 8Z" fill="currentColor"/>
+</svg>

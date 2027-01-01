@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Ws cam</title>
+  <path d="M7 36.41L32 50.85L32 59.09L7 44.66Z" fill="#b8c3cf"/>
+  <path d="M57 36.41L32 50.85L32 59.09L57 44.66Z" fill="#8e9faf"/>
+  <path d="M32 21.98L57 36.41L32 50.85L7 36.41Z" fill="#e2e8ef"/>
+  <path d="M32 21.98L57 36.41L57 44.66L32 59.09L7 44.66L7 36.41Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 36.41L32 50.85L57 36.41" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 50.85L32 59.09" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25.5 8.66L25.5 35.66A6.5 3.75 0 0 0 38.5 35.66L38.5 8.66Z" fill="#ffffff" stroke="#ffffff" stroke-width="4.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25.5 21.66L25.5 35.66A6.5 3.75 0 0 0 38.5 35.66L38.5 21.66Z" fill="#328bd3"/>
+  <path d="M34.27 21.66L34.27 39.18A6.5 3.75 0 0 0 38.5 35.66L38.5 21.66Z" fill="#236ead"/>
+  <path d="M25.5 21.66L25.5 35.66A6.5 3.75 0 0 0 38.5 35.66L38.5 21.66Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25.5 8.66L25.5 21.66A6.5 3.75 0 0 0 38.5 21.66L38.5 8.66Z" fill="#b8c3cf"/>
+  <path d="M34.27 8.66L34.27 25.18A6.5 3.75 0 0 0 38.5 21.66L38.5 8.66Z" fill="#8e9faf"/>
+  <path d="M25.5 8.66L25.5 21.66A6.5 3.75 0 0 0 38.5 21.66L38.5 8.66Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25.5 8.66A6.5 3.75 0 1 0 38.5 8.66A6.5 3.75 0 1 0 25.5 8.66Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

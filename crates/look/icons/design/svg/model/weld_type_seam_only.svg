@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Seam Only</title>
+  <path d="M8 43.5L36 43.5L36 54.5L8 54.5Z" fill="#b8c3cf"/>
+  <path d="M8 43.5L36 43.5L36 54.5L8 54.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M45 9.5L56 9.5L56 54.5L45 54.5Z" fill="#b8c3cf"/>
+  <path d="M45 9.5L56 9.5L56 54.5L45 54.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M36 43.5L45 43.5L45 54.5L36 54.5Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

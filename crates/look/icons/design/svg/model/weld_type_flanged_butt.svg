@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Flanged Butt</title>
+  <path d="M4 40L17 40L17 20L27 20L27 52L4 52Z" fill="#b8c3cf"/>
+  <path d="M4 40L17 40L17 20L27 20L27 52L4 52Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M60 40L47 40L47 20L37 20L37 52L60 52Z" fill="#b8c3cf"/>
+  <path d="M60 40L47 40L47 20L37 20L37 52L60 52Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M27 52L27 20Q32 12 37 20L37 52Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

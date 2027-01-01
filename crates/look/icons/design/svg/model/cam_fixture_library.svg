@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam fixture library</title>
+  <path d="M7.02 35.00L45.12 57.00L45.12 50.00L7.02 28.00Z" fill="#b8c3cf"/>
+  <path d="M58.98 49.00L45.12 57.00L45.12 50.00L58.98 42.00Z" fill="#8e9faf"/>
+  <path d="M20.88 20.00L58.98 42.00L45.12 50.00L7.02 28.00Z" fill="#e2e8ef"/>
+  <path d="M7.02 35.00L45.12 57.00L45.12 50.00L7.02 28.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M58.98 49.00L45.12 57.00L45.12 50.00L58.98 42.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20.88 20.00L58.98 42.00L45.12 50.00L7.02 28.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7.02 28.00L15.68 33.00L15.68 21.00L7.02 16.00Z" fill="#b8c3cf"/>
+  <path d="M29.54 25.00L15.68 33.00L15.68 21.00L29.54 13.00Z" fill="#8e9faf"/>
+  <path d="M20.88 8.00L29.54 13.00L15.68 21.00L7.02 16.00Z" fill="#e2e8ef"/>
+  <path d="M7.02 28.00L15.68 33.00L15.68 21.00L7.02 16.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29.54 25.00L15.68 33.00L15.68 21.00L29.54 13.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20.88 8.00L29.54 13.00L15.68 21.00L7.02 16.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17.41 32.00L27.80 38.00L27.80 28.00L17.41 22.00Z" fill="#328bd3"/>
+  <path d="M38.20 32.00L27.80 38.00L27.80 28.00L38.20 22.00Z" fill="#236ead"/>
+  <path d="M27.80 16.00L38.20 22.00L27.80 28.00L17.41 22.00Z" fill="#b9ddf8"/>
+  <path d="M17.41 32.00L27.80 38.00L27.80 28.00L17.41 22.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M38.20 32.00L27.80 38.00L27.80 28.00L38.20 22.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M27.80 16.00L38.20 22.00L27.80 28.00L17.41 22.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M26.07 39.00L34.73 44.00L34.73 32.00L26.07 27.00Z" fill="#b8c3cf"/>
+  <path d="M48.59 36.00L34.73 44.00L34.73 32.00L48.59 24.00Z" fill="#8e9faf"/>
+  <path d="M39.93 19.00L48.59 24.00L34.73 32.00L26.07 27.00Z" fill="#e2e8ef"/>
+  <path d="M26.07 39.00L34.73 44.00L34.73 32.00L26.07 27.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M48.59 36.00L34.73 44.00L34.73 32.00L48.59 24.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M39.93 19.00L48.59 24.00L34.73 32.00L26.07 27.00Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

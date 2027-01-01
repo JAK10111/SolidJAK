@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>View Back</title>
+  <path d="M34.97 30.29L53.64 41.06L53.64 19.51L34.97 8.73Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M10.36 22.94L29.03 33.72L29.03 55.28L10.36 44.5Z" fill="#b8c3cf"/>
+  <path d="M47.7 22.94L29.03 33.72L29.03 55.28L47.7 44.5Z" fill="#8e9faf"/>
+  <path d="M29.03 12.16L47.7 22.94L29.03 33.72L10.36 22.94Z" fill="#e2e8ef"/>
+  <path d="M29.03 12.16L47.7 22.94L47.7 44.5L29.03 55.28L10.36 44.5L10.36 22.94Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M10.36 22.94L29.03 33.72L47.7 22.94" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29.03 33.72L29.03 55.28" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

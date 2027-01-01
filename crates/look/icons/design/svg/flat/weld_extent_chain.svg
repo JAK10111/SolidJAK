@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Extent Chain</title>
+  <path d="M13 8L25 8A3 3 0 0 1 28 11L28 22A3 3 0 0 1 25 25L13 25A3 3 0 0 1 10 22L10 11A3 3 0 0 1 13 8Z" fill="currentColor"/>
+  <path d="M13 39L25 39A3 3 0 0 1 28 42L28 53A3 3 0 0 1 25 56L13 56A3 3 0 0 1 10 53L10 42A3 3 0 0 1 13 39Z" fill="currentColor"/>
+  <path d="M39 8L51 8A3 3 0 0 1 54 11L54 22A3 3 0 0 1 51 25L39 25A3 3 0 0 1 36 22L36 11A3 3 0 0 1 39 8Z" fill="currentColor"/>
+  <path d="M39 39L51 39A3 3 0 0 1 54 42L54 53A3 3 0 0 1 51 56L39 56A3 3 0 0 1 36 53L36 42A3 3 0 0 1 39 39Z" fill="currentColor"/>
+  <path d="M5 32L59 32" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

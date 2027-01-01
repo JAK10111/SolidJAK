@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Friction</title>
+  <path d="M4 23L29 23L29 42L4 42Z" fill="#b8c3cf"/>
+  <path d="M4 23L29 23L29 42L4 42Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M35 23L60 23L60 42L35 42Z" fill="#b8c3cf"/>
+  <path d="M35 23L60 23L60 42L35 42Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29 9L35 9Q40 32 35 55L29 55Q24 32 29 9Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

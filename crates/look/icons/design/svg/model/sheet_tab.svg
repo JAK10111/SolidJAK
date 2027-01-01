@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Sheet Tab</title>
+  <path d="M4.36 29.43L31.52 45.11L31.52 48.02L4.36 32.34Z" fill="#b8c3cf"/>
+  <path d="M56.73 30.55L31.52 45.11L31.52 48.02L56.73 33.45Z" fill="#8e9faf"/>
+  <path d="M29.57 14.87L56.73 30.55L31.52 45.11L4.36 29.43Z" fill="#e2e8ef"/>
+  <path d="M29.57 14.87L56.73 30.55L56.73 33.45L31.52 48.02L4.36 32.34L4.36 29.43Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4.36 29.43L31.52 45.11L56.73 30.55" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M31.52 45.11L31.52 48.02" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M40.24 41.75L48.01 46.23L48.01 49.14L40.24 44.66Z" fill="#328bd3"/>
+  <path d="M59.65 39.5L48.01 46.23L48.01 49.14L59.65 42.42Z" fill="#236ead"/>
+  <path d="M51.88 35.03L59.65 39.5L48.01 46.23L40.24 41.75Z" fill="#b9ddf8"/>
+  <path d="M51.88 35.03L59.65 39.5L59.65 42.42L48.01 49.14L40.24 44.66L40.24 41.75Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M40.24 41.75L48.01 46.23L59.65 39.5" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M48.01 46.23L48.01 49.14" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

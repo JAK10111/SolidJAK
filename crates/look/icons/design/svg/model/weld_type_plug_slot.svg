@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Plug Slot</title>
+  <path d="M5 18L59 18L59 32L5 32Z" fill="#b8c3cf"/>
+  <path d="M5 18L59 18L59 32L5 32Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M5 32L59 32L59 46L5 46Z" fill="#b8c3cf"/>
+  <path d="M5 32L59 32L59 46L5 46Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23 18L41 18L41 32L23 32Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,21 @@
+[package]
+name = "solidjak-cam"
+description = "Solid JAK: CAM-Kern – Werkzeug- und Maschinenbibliothek, Werkzeugwege (Planen, Bohren, 2D-Kontur, 2D-Tasche, Nut, Bohrfräsen, 2D-Fase), Maschinenkinematik, Mach4-Postprozessor, Einrichteblatt"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = ["serde"]
+# Bibliotheken und Programme als JSON speichern/laden.
+serde = ["dep:serde", "dep:serde_json"]
+
+[dependencies]
+serde = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+png = { workspace = true }
+# 29: Adaptiv-Schruppen, Rechenkern aus MitCad (MIT, siehe vendor/mitcad-adaptive/README.md).
+mitcad-adaptive = { path = "../../vendor/mitcad-adaptive" }
+
+[lints]
+workspace = true

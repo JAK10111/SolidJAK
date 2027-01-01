@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Style Sharp Edges</title>
+  <path d="M32 6.51L53.25 17.98L32 29.46L10.75 17.98Z" fill="currentColor"/>
+  <path d="M8 23.48L24 32.48Q29 35.48 29 40.48L29 57.48L8 45.48Z" fill="currentColor"/>
+  <path d="M56 23.48L40 32.48Q35 35.48 35 40.48L35 57.48L56 45.48Z" fill="currentColor"/>
+</svg>

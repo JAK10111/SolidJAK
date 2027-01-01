@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Drawing Centre Line</title>
+  <path d="M7.5 32A10.5 10.5 0 1 0 28.5 32A10.5 10.5 0 1 0 7.5 32Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M35.5 32A10.5 10.5 0 1 0 56.5 32A10.5 10.5 0 1 0 35.5 32Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M3 32L61 32" fill="none" stroke="#236ead" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 4 1 4"/>
+  <path d="M18 17L18 47" fill="none" stroke="#236ead" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46 17L46 47" fill="none" stroke="#236ead" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

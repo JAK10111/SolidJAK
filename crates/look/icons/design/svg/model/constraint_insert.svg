@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Constraint Insert</title>
+  <path d="M11 43.57L11 49.57A21 12.12 0 0 0 53 49.57L53 43.57Z" fill="#b8c3cf"/>
+  <path d="M39.35 43.57L39.35 60.93A21 12.12 0 0 0 53 49.57L53 43.57Z" fill="#8e9faf"/>
+  <path d="M11 43.57L11 49.57A21 12.12 0 0 0 53 49.57L53 43.57Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M11 43.57A21 12.12 0 1 0 53 43.57A21 12.12 0 1 0 11 43.57Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M22.5 43.57A9.5 5 0 1 0 41.5 43.57A9.5 5 0 1 0 22.5 43.57Z" fill="#34465b" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25.2 23.57L25.2 36.57A6.8 3.93 0 0 0 38.8 36.57L38.8 23.57Z" fill="#b8c3cf"/>
+  <path d="M34.38 23.57L34.38 40.25A6.8 3.93 0 0 0 38.8 36.57L38.8 23.57Z" fill="#8e9faf"/>
+  <path d="M25.2 23.57L25.2 36.57A6.8 3.93 0 0 0 38.8 36.57L38.8 23.57Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25.2 23.57A6.8 3.93 0 1 0 38.8 23.57A6.8 3.93 0 1 0 25.2 23.57Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 4.57L32 16.57" fill="none" stroke="#ffffff" stroke-width="7.05" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 24.57L27.5 15.57L36.5 15.57Z" fill="#ffffff" stroke="#ffffff" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 4.57L32 16.57" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 24.57L27.5 15.57L36.5 15.57Z" fill="#236ead"/>
+</svg>

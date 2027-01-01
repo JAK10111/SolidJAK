@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Backing Run</title>
+  <path d="M20 45.5A12 10 0 0 0 44 45.5Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M5 8.5L14 8.5L29 45.5L5 45.5Z" fill="#b8c3cf"/>
+  <path d="M5 8.5L14 8.5L29 45.5L5 45.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M59 8.5L50 8.5L35 45.5L59 45.5Z" fill="#b8c3cf"/>
+  <path d="M59 8.5L50 8.5L35 45.5L59 45.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 8.5L29 45.5L35 45.5L50 8.5Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

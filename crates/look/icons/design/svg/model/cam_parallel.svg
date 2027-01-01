@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam parallel</title>
+  <path d="M7 30L32 44L32 54L7 40Z" fill="#b8c3cf"/>
+  <path d="M57 30L32 44L32 54L57 40Z" fill="#8e9faf"/>
+  <path d="M7 30C12 18 20 14 28 20C36 26 44 12 57 30L32 44Z" fill="#b9ddf8"/>
+  <path d="M7 30C12 18 20 14 28 20C36 26 44 12 57 30L57 40L32 54L7 40Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 30L32 44L57 30M32 44L32 54" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 33C17 24 21 21 26 25M21 37C24 28 28 26 33 29M28 41C31 31 36 28 41 31M37 38C40 29 45 27 49 30" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

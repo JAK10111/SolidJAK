@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Solid JAK entfernen</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<style>
+@font-face{font-family:Inter;font-weight:400 600;src:url(@INTER@) format('woff2')}@font-face{font-family:Saira;font-weight:700;src:url(@SAIRA@) format('woff2')}
+
+:root{color-scheme:dark;--blue:#0a49cf;--sky:#35b4ff;--black:#07080c;--sys:-apple-system,BlinkMacSystemFont,"Inter",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;overflow:hidden}
+body{margin:0;background:#000;color:#fff;font:16px/1.5 Inter,-apple-system,sans-serif;overflow-x:clip}
+section{padding:clamp(28px,4vw,60px) max(16px,calc((100vw - 1040px)/2))}
+h1,h2,h3{font-family:Saira,Inter,sans-serif;line-height:1.08;margin:0;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:clamp(30px,4.4vw,42px)}
+section>p{max-width:62ch;margin:10px 0 0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ffd21f;outline-offset:2px}
+/* eigenes Fenster */
+.own{background:#000;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #2b3040;max-width:1040px;margin:auto;transform-origin:0 0;font-family:Inter,sans-serif;color:#f2f5fb}
+.lights{display:flex;gap:8px;padding:13px 14px;height:38px}.lights i{width:12px;height:12px;border-radius:50%;background:#ff5f57}.lights i+i{background:#febc2e}.lights i+i+i{background:#28c840}
+.own .in{display:flex;flex-direction:column}
+.logo{display:grid;place-items:center;padding:0 14px 6px}
+.ring{position:relative;width:min(100%,270px);aspect-ratio:1}
+.ring>*{position:absolute}
+.ring svg{inset:0;width:100%;height:100%;fill:none;overflow:visible}
+.puls{left:12.5%;top:10.6%;width:75%;aspect-ratio:640/672;animation:puls 2.8s ease-in-out infinite}
+.puls img{position:absolute;inset:0;width:100%;height:100%}
+.spin{stroke:#1668ff;stroke-width:1.5;opacity:.55;animation:spin 5s linear infinite paused;transition:opacity .4s}
+.spin .h{stroke:#8fdcff}
+.work .spin{opacity:1;animation-play-state:running}
+.arc{stroke:#1d2231;stroke-width:2.6}.arc .a{stroke:var(--sky);stroke-dasharray:0 100}.arc .d{fill:#fff;stroke:none}
+@keyframes puls{50%{transform:scale(1.035)}}@keyframes spin{to{transform:rotate(360deg)}}
+.pane{padding:14px 20px 18px;display:flex;flex-direction:column;min-height:392px}
+.pane h3{font-size:30px}
+.pane p{margin:8px 0 0;color:#c5cddd}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.steps button{height:44px;display:grid;align-items:center}.steps button::before{content:"";height:5px;background:#2a3042;clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}
+.steps button.on::before{background:var(--sky)}
+.now{font-size:14px;color:#a9b5cb;margin-bottom:12px}
+.list{list-style:none;margin:12px 0 0;padding:0}
+.list li{display:grid;grid-template-columns:24px 1fr;gap:10px;padding:8px 0;border-top:1px solid #222837;font-size:15px;line-height:1.4}
+.list li:first-child{border:0}.list b{display:block;font-weight:600;color:#fff}.list span{color:#b6c0d3}
+.list svg{width:22px;height:22px;margin-top:1px}
+.foot{margin-top:auto;padding-top:18px;display:flex;gap:10px;justify-content:flex-end}
+.go,.sec{min-height:46px;padding:0 22px;border-radius:7px;font-weight:600}
+.go{background:#1668ff;color:#fff}.go:hover{background:#2f7aff}.go:disabled{background:#252b3a;color:#8e99ae;cursor:default}
+.sec{background:#1b202c}.fix{background:#ffd21f;color:#161200;min-height:44px;padding:0 14px;border-radius:7px;font-weight:600;margin-top:8px}
+.pct{font:700 48px/1 Saira,sans-serif;font-variant-numeric:tabular-nums}
+.track{height:14px;background:#1d2231;margin-top:14px;clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%)}.track i{display:block;height:100%;background:var(--sky);width:0}
+.ph{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin-top:12px;font-size:14px;color:#b6c0d3}
+.ph div{display:flex;gap:8px;align-items:center}.ph svg{width:18px;height:18px;flex:none}.ph .is{color:#fff;font-weight:600}
+.log{flex:1;min-height:0;margin-top:12px;background:#05070c;border:1px solid #222837;border-radius:6px;padding:8px 10px;overflow:auto;font:11.5px/1.55 ui-monospace,Menlo,monospace;color:#a9b5cb;white-space:pre-wrap;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text}
+.log i{color:#5d6a85;font-style:normal}
+.meter{display:flex;align-items:baseline;gap:14px;margin-top:8px}.meter span{color:#a9b5cb;font-size:14px;font-variant-numeric:tabular-nums}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:12px 0 0;font-size:14px;color:#b6c0d3}.facts dt{color:#8fd0ff}.facts dd{margin:0;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text}
+.done{width:56px;height:56px;margin-bottom:10px}
+label.ck{display:grid;grid-template-columns:24px 1fr;gap:12px;padding:12px 0;font-size:15px;line-height:1.4;border-top:1px solid #222837}
+label.ck:first-of-type{margin-top:14px}label.ck input{width:22px;height:22px;margin:0;accent-color:#1668ff}label.ck span{color:#b6c0d3}label.ck b{display:block;color:#fff;font-weight:600}
+.own.wide .in{display:grid;grid-template-columns:42% 1fr;height:500px}
+.own.wide .logo{height:100%;padding:0 0 38px 18px}.own.wide .ring{width:100%}
+.own.wide .pane{padding:0 30px 26px 26px;min-height:0;height:500px}
+
+.own{border-radius:0;box-shadow:none;max-width:none;height:100vh;padding-top:38px;-webkit-user-select:none;user-select:none;cursor:default}
+.steps i{height:44px;display:grid;align-items:center}.steps i::before{content:"";height:5px;background:#2a3042;clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}.steps i.on::before{background:var(--sky)}
+@media(prefers-reduced-motion:reduce){.puls,.spin{animation:none}}
+
+.own.wide .in{grid-template-columns:36% 1fr;height:562px}.own.wide .pane{height:562px;padding:0 26px 24px 22px}
+.rows{flex:1;min-height:0;overflow:auto;margin:10px -8px 0 0;padding-right:8px;scrollbar-color:#36405a transparent}
+label.ck{grid-template-columns:22px 1fr auto;padding:9px 0;font-size:14px}label.ck:first-of-type{margin:0;border:0}label.ck b{font-size:15px}label.ck em{font-style:normal;font-variant-numeric:tabular-nums;color:#8fd0ff;font-weight:600;white-space:nowrap}
+label.ck input:not(:checked)~*{opacity:.5}
+.keep{display:grid;grid-template-columns:22px 1fr;gap:12px;background:#0f1a14;border:1px solid #1e4a30;border-radius:8px;padding:10px 12px;margin-top:10px;font-size:14px;line-height:1.4;color:#c5d9cc}.keep svg{width:22px;height:22px}.keep b{color:#fff}
+.one{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:9px 0;border-top:1px solid #1d2433;font-size:15px}.one:first-child{border:0}.one svg{width:20px;height:20px}.one em{font-style:normal;color:#8fd0ff;font-weight:600}
+.foot{padding-top:14px;align-items:center}.sum{margin-right:auto;line-height:1.2;color:#a9b5cb;font-size:13px}.sum b{display:block;font:700 28px/1.1 Saira,sans-serif;color:#fff;font-variant-numeric:tabular-nums}
+.pane h3{margin-top:4px}.go.hot{background:#ffd21f;color:#161200}.go.hot:hover{background:#ffdf5c}.go.hot:disabled{background:#252b3a;color:#8e99ae}
+.ph{grid-template-columns:1fr}.big{font:700 56px/1 Saira,sans-serif;font-variant-numeric:tabular-nums;margin-top:22px}
+</style></head><body><div class="own wide"><div class="in">
+<div class="logo"><div class="ring" id="ring"><div class="puls"><img src="@GREY@" alt=""><img id="col" src="@LOGO@" alt="Logo von Solid JAK"></div>
+<svg class="spin" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42.500" pathLength="120" stroke-dasharray="22 4 8 4 2 4 22 4 8 4 2 36"/><circle class="h" cx="50" cy="50" r="42.500" pathLength="120" stroke-dasharray="26 94" stroke-dashoffset="-87"/></svg>
+<svg class="arc" viewBox="0 0 100 100" role="img" aria-label="Fortschritt"><circle cx="50" cy="50" r="47.500"/><circle class="a" id="arc" cx="50" cy="50" r="47.500" pathLength="100" transform="rotate(-90 50 50)"/><circle class="d" id="dot" cx="50" cy="2.500" r="1.900"/></svg></div></div>
+<div class="pane" id="pane" aria-live="polite"></div></div></div>
+<script>{
+const $=i=>document.getElementById(i),esc=x=>String(x).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const ok='<svg viewBox="0 0 22 22" role="img" aria-label="In Ordnung"><circle cx="11" cy="11" r="11" fill="#1fa855"/><path d="M6 11.5l3.4 3.4L16 8" fill="none" stroke="#fff" stroke-width="2.4"/></svg>',
+warn='<svg viewBox="0 0 22 22" role="img" aria-label="Achtung"><path d="M11 1l11 20H0z" fill="#ffd21f"/><path d="M11 8v6m0 2v2.4" stroke="#161200" stroke-width="2.4"/></svg>',
+wait='<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9.5" fill="none" stroke="#475069" stroke-width="2"/></svg>',
+dia='<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 2l8 4.5v9L11 20l-8-4.5v-9z" fill="#1668ff"/><path d="M3 6.5l8 4.5 8-4.5M11 11v9" stroke="#fff" stroke-width="1.6" fill="none"/></svg>';
+let page='find',seen=0,found=null,off=new Set(),bytes=null,log=[],now='',done=null,failed='',start=0;
+const send=o=>window.ipc.postMessage(JSON.stringify(o));
+const num=(x,n)=>x.toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n});
+const size=b=>b>=1e10?num(b/1e9,0)+' GB':b>=1e8?num(b/1e9,1)+' GB':b>=1e5?num(b/1e6,1)+' MB':b>0?num(b/1e3,0)+' kB':'';
+const sec=ms=>num(ms/1000,2);
+const chosen=()=>found.items.filter(i=>!off.has(i.key)),sum=()=>chosen().reduce((a,i)=>a+i.bytes,0);
+const fill=p=>$('col').style.clipPath=`inset(${100-p}% 0 0 0)`;
+const ring=(p,w)=>{$('arc').style.strokeDasharray=p+' '+(100.01-p);$('dot').style.opacity=p>0&&p<100?1:0;$('dot').setAttribute('transform',`rotate(${p*3.6} 50 50)`);$('ring').classList.toggle('work',!!w)};
+const share=()=>bytes?bytes.total?bytes.done/bytes.total*100:0:0;
+const line=l=>`<i>${sec(l.ms).padStart(6)} s</i>  ${esc(l.text)}\n`;
+const foot=(l,r)=>`<div class="foot">${l}${r}</div>`,btn=(a,t,c='go',d='')=>`<button class="${c}" data-a="${a}" ${d}>${t}</button>`;
+const keep=t=>`<div class="keep">${ok}<div>${t}</div></div>`;
+const li=(ic,b,t)=>`<li>${ic}<div><b>${b}</b><span>${t}</span></div></li>`;
+const total=()=>`<div class="sum"><b>${size(sum())||'0 GB'}</b>werden entfernt</div>`;
+const phases=()=>chosen().map((i,k,a)=>{const at=a.findIndex(x=>x.key==now);return `<div class="${k==at?'is':''}">${at>=0&&k<at?ok:k==at?dia:wait}${esc(i.title)}</div>`}).join('');
+const pages={
+ find:()=>`<h3>Ich suche alles von Solid JAK</h3><p>Dabei wird nichts verändert. Fragt dein Mac, ob dieses Programm in „Downloads“ oder „Schreibtisch“ schauen darf, klick auf „Erlauben“. Dort liegen oft alte Pakete.</p><div class="big" id="seen">${size(seen)||'0 GB'}</div><p style="margin-top:4px">bis jetzt gefunden</p>`,
+ none:()=>`<svg class="done" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#1fa855"/><path d="M6 11.5l3.4 3.4L16 8" fill="none" stroke="#fff" stroke-width="2.2"/></svg><h3>Hier ist nichts von Solid JAK</h3><p>Dein Mac ist schon frei davon.</p>${foot('',btn('close','Schließen'))}`,
+ list:()=>`<h3>Das habe ich gefunden</h3><div class="rows">${found.items.map(i=>`<label class="ck"><input type="checkbox" data-k="${i.key}" ${off.has(i.key)?'':'checked'}><span><b>${esc(i.title)}</b>${esc(i.text)}</span><em>${size(i.bytes)}</em></label>`).join('')}${found.closed.length?`<div class="keep" style="background:#1d1a0c;border-color:#5b4d10;color:#ddd3a8">${warn}<div><b>${esc(found.closed.join(' und '))}</b> durfte ich nicht ansehen. Alte Pakete dort musst du selbst löschen.</div></div>`:''}</div>${keep(`<b>Deine Zeichnungen und dein G-Code bleiben.</b> ${found.drawings?`${found.drawings==1?'Eine Datei liegt':found.drawings+' Dateien liegen'} in einem Ordner, der wegkommt. Die sichere ich vorher.`:'STEP, Konstruktionen, STL, DXF und TAP fasse ich nicht an.'}`)}${foot(total(),btn('ask','Entfernen','go',chosen().length?'':'disabled'))}`,
+ ask:()=>`<h3>Wirklich entfernen?</h3><div class="rows">${chosen().map(i=>`<div class="one">${dia}<b>${esc(i.title)}</b><em>${size(i.bytes)}</em></div>`).join('')}</div><p>Was nicht in den Papierkorb kommt, ist danach endgültig weg. Ist Solid JAK noch offen, wird es zuerst geschlossen und fragt dich, ob du speichern willst.</p>${foot(total(),btn('list','Zurück','sec')+btn('remove','Ja, entfernen','go hot'))}`,
+ work:()=>`<h3>${now?'Solid JAK wird entfernt':'Solid JAK wird geschlossen'}</h3><div class="meter"><div class="pct" id="pc">0 %</div><span id="mb">${now?'':'Fragt Solid JAK nach dem Speichern, antworte dort.'}</span></div><div class="track"><i id="tr"></i></div><div class="ph" id="ph"></div><div class="log" id="log" aria-label="Protokoll">${log.map(line).join('')}</div>`,
+ done:()=>{const f=done.failed,r=done.rescued;return `<svg class="done" viewBox="0 0 22 22" aria-hidden="true">${f.length?'<path d="M11 1l11 20H0z" fill="#ffd21f"/><path d="M11 8v6m0 2v2.4" stroke="#161200" stroke-width="2.4"/>':'<circle cx="11" cy="11" r="11" fill="#1fa855"/><path d="M6 11.5l3.4 3.4L16 8" fill="none" stroke="#fff" stroke-width="2.2"/>'}</svg><h3>${f.length?'Fast alles ist weg':found.items.length==chosen().length&&!found.closed.length?'Dein Mac ist frei von Solid JAK':'Das Gewählte ist entfernt'}</h3><ul class="list" style="overflow:auto">${f.length?li(warn,f.length==1?'Eins ließ sich nicht entfernen':f.length+' Dinge ließen sich nicht entfernen',f.slice(0,6).map(esc).join('<br>')):''}${done.free&&start?li(ok,'Freier Platz',`Vorher ${size(start)}, jetzt ${size(done.free)}.${done.free-start<sum()*.8?" Den Rest gibt macOS nach und nach frei.":""}`):''}${li(ok,'Zeichnungen und G-Code',r?`${r.n==1?'Eine Datei liegt':r.n+' Dateien liegen'} jetzt in deinem Benutzerordner unter „${esc(r.folder)}“. Alles andere ist an seinem Platz.`:'Liegen unverändert an ihrem Platz.')}${done.trashed?li(dia,'Papierkorb','Werkzeuge, Einstellungen und Pakete liegen dort, bis du ihn leerst.'):''}${done.dock?li(dia,'Symbol im Dock','Steht dort jetzt ein Fragezeichen, zieh es einfach heraus.'):''}${li(dia,'Dieses Programm',f.length?'Bleibt da, damit du es noch einmal versuchen kannst.':'Löscht sich selbst, sobald du das Fenster schließt.')}</ul>${foot('',(f.length?btn('again','Noch einmal','sec'):'')+btn('close','Schließen'))}`},
+ error:()=>`<svg class="done" viewBox="0 0 22 22" aria-hidden="true"><path d="M11 1l11 20H0z" fill="#ffd21f"/><path d="M11 8v6m0 2v2.4" stroke="#161200" stroke-width="2.4"/></svg><h3>Das hat nicht geklappt</h3><p style="overflow:auto;-webkit-user-select:text;user-select:text">${esc(failed)}</p>${foot('',btn('again','Noch einmal','sec')+btn('close','Schließen'))}`};
+// Alles hier zeigt nur, was das Programm meldet; die Seite rechnet und wartet nichts dazu.
+let due=false;
+const later=()=>{if(!due){due=true;requestAnimationFrame(()=>{due=false;meter()})}};
+function meter(){
+ if(page=='find'){$('seen').textContent=size(seen)||'0 GB';return}
+ if(page!='work')return;
+ const p=share();$('pc').textContent=Math.floor(p)+' %';$('tr').style.width=p+'%';fill(100-p);ring(p,true);
+ if(bytes&&now)$('mb').textContent=`${size(bytes.done)||'0 GB'} von ${size(bytes.total)} · ${sec(bytes.ms)} s`;$('ph').innerHTML=phases()}
+function go(p){page=p;$('pane').innerHTML='<div style="height:12px"></div>'+pages[p]();
+ fill(p=='done'||p=='none'?0:100);ring(p=='done'||p=='none'?100:0,p=='find'||p=='work');meter();
+ const l=$('log');if(l)l.scrollTop=l.scrollHeight}
+const find=()=>{seen=0;found=null;go('find');send({do:'find'})};
+self.sj=m=>{
+ if(m.type=='seen'){seen=m.bytes;later()}
+ else if(m.type=='found'){found=m;start=m.free;go(m.items.length?'list':'none')}
+ else if(m.type=='begin'){const first=!now;now=m.key;if(first)go('work');later()}
+ else if(m.type=='bytes'){bytes=m;later()}
+ else if(m.type=='line'){log.push(m);const l=$('log');if(l){l.insertAdjacentHTML('beforeend',line(m));l.scrollTop=l.scrollHeight}}
+ else if(m.type=='error'){failed=m.text;go('error')}
+ else if(m.type=='done'){done=m;go('done')}};
+$('pane').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;e.target.checked?off.delete(k):off.add(k);const y=document.querySelector('.rows').scrollTop;go('list');document.querySelector('.rows').scrollTop=y;document.querySelector(`[data-k=${k}]`).focus()});
+$('pane').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.dataset.a;
+ if(a=='close')send({do:'close'});
+ else if(a=='again')find();
+ else if(a=='remove'){bytes=null;log=[];now='';go('work');send({do:'remove',keys:chosen().map(i=>i.key)})}
+ else go(a)});
+find();
+}</script></body></html>

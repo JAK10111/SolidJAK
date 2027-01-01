@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Bead Line</title>
+  <path d="M5 38.5L59 38.5L59 53.5L5 53.5Z" fill="#b8c3cf"/>
+  <path d="M5 38.5L59 38.5L59 53.5L5 53.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12 38.5Q32 10.5 52 38.5Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

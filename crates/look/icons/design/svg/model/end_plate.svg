@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>End Plate</title>
+  <path d="M2.56 35.5L32 52.5L32 56.5L2.56 39.5Z" fill="#b8c3cf"/>
+  <path d="M61.44 35.5L32 52.5L32 56.5L61.44 39.5Z" fill="#8e9faf"/>
+  <path d="M32 18.5L61.44 35.5L32 52.5L2.56 35.5Z" fill="#e2e8ef"/>
+  <path d="M32 18.5L61.44 35.5L61.44 39.5L32 56.5L2.56 39.5L2.56 35.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M2.56 35.5L32 52.5L61.44 35.5" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 52.5L32 56.5" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8.62 35.5A2.6 1.6 0 1 0 13.82 35.5A2.6 1.6 0 1 0 8.62 35.5Z" fill="#34465b" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29.4 47.5A2.6 1.6 0 1 0 34.6 47.5A2.6 1.6 0 1 0 29.4 47.5Z" fill="#34465b" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M50.18 35.5A2.6 1.6 0 1 0 55.38 35.5A2.6 1.6 0 1 0 50.18 35.5Z" fill="#34465b" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29.4 23.5A2.6 1.6 0 1 0 34.6 23.5A2.6 1.6 0 1 0 29.4 23.5Z" fill="#34465b" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24.03 35.5L34.42 41.5L47.76 19.5L37.37 13.5Z" fill="#b8c3cf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M34.42 41.5L44.82 35.5L58.15 13.5L47.76 19.5Z" fill="#8e9faf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M37.37 13.5L47.76 19.5L58.15 13.5L47.76 7.5Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Sheet Rip</title>
+  <path d="M7.5 43L32.5 43L44.5 43L44.5 9L56.5 9L56.5 55L7.5 55Z" fill="#b8c3cf"/>
+  <path d="M7.5 43L32.5 43L44.5 43L44.5 9L56.5 9L56.5 55L7.5 55Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M27.5 43Q43.5 43 44.5 23L44.5 43Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

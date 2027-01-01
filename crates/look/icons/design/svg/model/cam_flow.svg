@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam flow</title>
+  <path d="M7.00 30.40L32.00 44.80L32.00 55.80L7.00 41.40Z" fill="#b8c3cf"/>
+  <path d="M57.00 30.40L32.00 44.80L32.00 55.80L57.00 41.40Z" fill="#8e9faf"/>
+  <path d="M32.00 16.00L57.00 30.40L32.00 44.80L7.00 30.40Z" fill="#b9ddf8"/>
+  <path d="M32.00 16.00L57.00 30.40L57.00 41.40L32.00 55.80L7.00 41.40L7.00 30.40Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7.00 30.40L32.00 44.80L57.00 30.40" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.00 44.80L32.00 55.80" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29.50 20.32L29.63 21.89L30.01 23.32L30.86 24.47L32.29 25.30L34.30 25.79L36.77 26.01L39.50 26.08L42.23 26.15L44.70 26.37L46.71 26.86L48.14 27.69L48.99 28.84L49.37 30.27L49.50 31.84 M22.00 24.64L22.13 26.21L22.51 27.64L23.36 28.79L24.79 29.62L26.80 30.11L29.27 30.33L32.00 30.40L34.73 30.47L37.20 30.69L39.21 31.18L40.64 32.01L41.49 33.16L41.87 34.59L42.00 36.16 M14.50 28.96L14.63 30.53L15.01 31.96L15.86 33.11L17.29 33.94L19.30 34.43L21.77 34.65L24.50 34.72L27.23 34.79L29.70 35.01L31.71 35.50L33.14 36.33L33.99 37.48L34.37 38.91L34.50 40.48" fill="none" stroke="#236ead" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

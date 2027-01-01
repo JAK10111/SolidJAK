@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld</title>
+  <path d="M4.36 40.12L33.45 56.92L33.45 60.28L4.36 43.48Z" fill="#b8c3cf"/>
+  <path d="M59.64 41.8L33.45 56.92L33.45 60.28L59.64 45.16Z" fill="#8e9faf"/>
+  <path d="M30.55 25L59.64 41.8L33.45 56.92L4.36 40.12Z" fill="#e2e8ef"/>
+  <path d="M30.55 25L59.64 41.8L59.64 45.16L33.45 60.28L4.36 43.48L4.36 40.12Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4.36 40.12L33.45 56.92L59.64 41.8" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M33.45 56.92L33.45 60.28" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25.7 6.52L54.8 23.32L54.8 44.6L25.7 27.8Z" fill="#b8c3cf"/>
+  <path d="M59.64 20.52L54.8 23.32L54.8 44.6L59.64 41.8Z" fill="#8e9faf"/>
+  <path d="M30.55 3.72L59.64 20.52L54.8 23.32L25.7 6.52Z" fill="#e2e8ef"/>
+  <path d="M30.55 3.72L59.64 20.52L59.64 41.8L54.8 44.6L25.7 27.8L25.7 6.52Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25.7 6.52L54.8 23.32L59.64 20.52" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M54.8 23.32L54.8 44.6" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25.7 18.84L54.8 35.64L46.06 49.64L16.97 32.84Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M54.8 35.64L54.8 44.6L46.06 49.64Z" fill="#236ead" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

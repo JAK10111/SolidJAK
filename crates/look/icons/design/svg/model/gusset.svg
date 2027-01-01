@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Gusset</title>
+  <path d="M8.62 41.18L38.55 58.46L38.55 62.78L8.62 45.5Z" fill="#b8c3cf"/>
+  <path d="M55.38 48.74L38.55 58.46L38.55 62.78L55.38 53.06Z" fill="#8e9faf"/>
+  <path d="M25.45 31.46L55.38 48.74L38.55 58.46L8.62 41.18Z" fill="#e2e8ef"/>
+  <path d="M25.45 31.46L55.38 48.74L55.38 53.06L38.55 62.78L8.62 45.5L8.62 41.18Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8.62 41.18L38.55 58.46L55.38 48.74" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M38.55 58.46L38.55 62.78" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8.62 10.94L12.36 13.1L12.36 43.34L8.62 41.18Z" fill="#b8c3cf"/>
+  <path d="M29.19 3.38L12.36 13.1L12.36 43.34L29.19 33.62Z" fill="#8e9faf"/>
+  <path d="M25.45 1.22L29.19 3.38L12.36 13.1L8.62 10.94Z" fill="#e2e8ef"/>
+  <path d="M25.45 1.22L29.19 3.38L29.19 33.62L12.36 43.34L8.62 41.18L8.62 10.94Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8.62 10.94L12.36 13.1L29.19 3.38" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12.36 13.1L12.36 43.34" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M18.91 39.56L41.35 52.52L18.91 15.8Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

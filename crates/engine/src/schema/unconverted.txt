@@ -1,0 +1,49 @@
+# Commands that predate the rule that every command has input and output schemas
+# (coverage_tests.rs). This list only shrinks: when you give a command its contract and output
+# type, remove its line. Never add one: a new command comes with both schemas. Sorted, one id
+# per line.
+cam.adaptive3d
+cam.blend
+cam.bore
+cam.chamfer
+cam.circular
+cam.contour
+cam.contour3d
+cam.drill
+cam.engrave
+cam.face
+cam.flat
+cam.flow
+cam.folder
+cam.geodesic
+cam.horizontal
+cam.machine_library
+cam.manual_nc
+cam.morph
+cam.morphed_spiral
+cam.nc_program
+cam.open
+cam.operation
+cam.operations
+cam.parallel
+cam.pattern
+cam.pencil
+cam.pocket
+cam.pocket3d
+cam.post
+cam.post_library
+cam.probe_wcs
+cam.project
+cam.radial
+cam.ramp
+cam.save
+cam.scallop
+cam.setup
+cam.setup_sheet
+cam.simulate
+cam.slot
+cam.spiral
+cam.template_library
+cam.thread
+cam.tool_library
+cam.trace

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld State Lost Reference</title>
+  <path d="M26 38L38 26" fill="none" stroke="#6f879c" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+  <path d="M6 47A11 11 0 1 0 28 47A11 11 0 1 0 6 47Z" fill="#b9ddf8" stroke="#236ead" stroke-width="5.05" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M36 17A11 11 0 1 0 58 17A11 11 0 1 0 36 17Z" fill="#b9ddf8" stroke="#236ead" stroke-width="5.05" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

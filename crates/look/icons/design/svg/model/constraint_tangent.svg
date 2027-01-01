@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Constraint Tangent</title>
+  <path d="M10.89 11L36.87 26L36.87 56L10.89 41Z" fill="#b8c3cf"/>
+  <path d="M42.06 23L36.87 26L36.87 56L42.06 53Z" fill="#8e9faf"/>
+  <path d="M16.08 8L42.06 23L36.87 26L10.89 11Z" fill="#e2e8ef"/>
+  <path d="M16.08 8L42.06 23L42.06 53L36.87 56L10.89 41L10.89 11Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M10.89 11L36.87 26L42.06 23" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M36.87 26L36.87 56" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.11 15.5L32.11 47.5A10.5 6.06 0 0 0 53.11 47.5L53.11 15.5Z" fill="#b8c3cf"/>
+  <path d="M46.28 15.5L46.28 53.18A10.5 6.06 0 0 0 53.11 47.5L53.11 15.5Z" fill="#8e9faf"/>
+  <path d="M32.11 15.5L32.11 47.5A10.5 6.06 0 0 0 53.11 47.5L53.11 15.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.11 15.5A10.5 6.06 0 1 0 53.11 15.5A10.5 6.06 0 1 0 32.11 15.5Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.11 18.5L32.11 48.5" fill="none" stroke="#ffffff" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.11 18.5L32.11 48.5" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

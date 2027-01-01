@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Shaft Spline</title>
+  <path d="M12 32.51L12 48.51A20 11.55 0 0 0 52 48.51L52 32.51Z" fill="#b8c3cf"/>
+  <path d="M39 32.51L39 59.33A20 11.55 0 0 0 52 48.51L52 32.51Z" fill="#8e9faf"/>
+  <path d="M12 32.51L12 48.51A20 11.55 0 0 0 52 48.51L52 32.51Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12 32.51A20 11.5 0 0 0 52 32.51L52 32.51A20 11.5 0 0 0 12 32.51Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M10 15.51L18 24.61L18 44.61L10 35.51Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M27 27L37 27L37 47L27 47Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46 24.61L54 15.51L54 35.51L46 44.61Z" fill="#236ead" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M18 22.51L27 22.51L27 41.01L18 41.01Z" fill="#b8c3cf" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M37 22.51L46 22.51L46 41.01L37 41.01Z" fill="#8e9faf" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M48.3 17.5L52.86 19.26L48.49 23.32L43.36 22.09L36.94 24.08L36.37 27.07L27.63 27.07L27.06 24.08L20.64 22.09L15.51 23.32L11.14 19.26L15.7 17.5L15.7 13.52L11.14 11.76L15.51 7.7L20.64 8.93L27.06 6.94L27.63 3.95L36.37 3.95L36.94 6.94L43.36 8.93L48.49 7.7L52.86 11.76L48.3 13.52Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam morph</title>
+  <path d="M7.00 30.40L32.00 44.80L32.00 55.80L7.00 41.40Z" fill="#b8c3cf"/>
+  <path d="M57.00 30.40L32.00 44.80L32.00 55.80L57.00 41.40Z" fill="#8e9faf"/>
+  <path d="M32.00 16.00L57.00 30.40L32.00 44.80L7.00 30.40Z" fill="#b9ddf8"/>
+  <path d="M32.00 16.00L57.00 30.40L57.00 41.40L32.00 55.80L7.00 41.40L7.00 30.40Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7.00 30.40L32.00 44.80L57.00 30.40" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.00 44.80L32.00 55.80" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M31.00 19.46L31.09 21.05L31.25 22.60L31.54 24.08L32.02 25.45L32.74 26.68L33.72 27.76L35.00 28.67L36.58 29.41L38.45 29.98L40.59 30.39L42.97 30.66L45.54 30.83L48.24 30.92L51.00 30.98 M25.00 22.91L25.47 24.29L25.98 25.64L26.59 26.93L27.33 28.15L28.25 29.27L29.35 30.28L30.67 31.16L32.21 31.92L33.96 32.56L35.90 33.09L38.02 33.52L40.27 33.87L42.61 34.16L45.00 34.43 M19.00 26.37L19.84 27.53L20.71 28.68L21.63 29.79L22.64 30.85L23.75 31.86L24.99 32.79L26.35 33.66L27.84 34.44L29.47 35.15L31.21 35.79L33.06 36.37L34.99 36.90L36.98 37.40L39.00 37.89 M13.00 29.82L14.21 30.77L15.43 31.71L16.68 32.64L17.95 33.56L19.26 34.45L20.62 35.31L22.02 36.15L23.48 36.96L24.98 37.74L26.52 38.49L28.11 39.23L29.72 39.94L31.35 40.65L33.00 41.34" fill="none" stroke="#236ead" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

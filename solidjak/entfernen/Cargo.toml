@@ -1,0 +1,29 @@
+[package]
+name = "solidjak-entfernen"
+version = "27.0.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT OR Apache-2.0"
+publish = false
+
+# Wie der Installer: ein eigenes kleines Programm außerhalb des großen Arbeitsbereichs.
+[workspace]
+
+[dependencies]
+serde_json = "1"
+tao = "0.38"
+toml_edit = "0.25"
+wry = "0.58"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSError", "NSFileManager", "NSString", "NSURL"] }
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

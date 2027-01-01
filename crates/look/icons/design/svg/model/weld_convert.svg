@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Convert</title>
+  <path d="M4.96 7.56L31.96 7.56" fill="none" stroke="#34465b" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12.96 7.56L24.96 7.56L12.96 19.56Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23.38 43.97L42.59 55.07L42.59 57.29L23.38 46.19Z" fill="#b8c3cf"/>
+  <path d="M59.89 45.08L42.59 55.07L42.59 57.29L59.89 47.3Z" fill="#8e9faf"/>
+  <path d="M40.67 33.98L59.89 45.08L42.59 55.07L23.38 43.97Z" fill="#e2e8ef"/>
+  <path d="M40.67 33.98L59.89 45.08L59.89 47.3L42.59 57.29L23.38 46.19L23.38 43.97Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23.38 43.97L42.59 55.07L59.89 45.08" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M42.59 55.07L42.59 57.29" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M37.47 21.77L56.7 32.87L56.7 46.93L37.47 35.83Z" fill="#b8c3cf"/>
+  <path d="M59.89 31.02L56.7 32.87L56.7 46.93L59.89 45.08Z" fill="#8e9faf"/>
+  <path d="M40.67 19.92L59.89 31.02L56.7 32.87L37.47 21.77Z" fill="#e2e8ef"/>
+  <path d="M40.67 19.92L59.89 31.02L59.89 45.08L56.7 46.93L37.47 35.83L37.47 21.77Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M37.47 21.77L56.7 32.87L59.89 31.02" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M56.7 32.87L56.7 46.93" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M37.47 29.91L56.7 41.01L50.92 50.26L31.71 39.16Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M56.7 41.01L56.7 46.93L50.92 50.26Z" fill="#236ead" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.95 15.56Q45.95 15.56 47.95 24.56" fill="none" stroke="#ffffff" stroke-width="7.65" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.95 15.56Q45.95 15.56 47.95 24.56" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M48.95 34.56L41.45 23.56L54.95 22.56Z" fill="#236ead"/>
+</svg>

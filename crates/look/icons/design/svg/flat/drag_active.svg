@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Drag Active</title>
+  <path d="M9.5 55.3L13.5 47.3L33.5 47.3L37.5 55.3Z" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M27.8 40.24A5.4 5.4 0 0 1 17.2 42.36L12.2 17.36A5.4 5.4 0 0 1 22.8 15.24Z" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17.97 20.88A4.6 4.6 0 0 1 17.03 11.72L46.03 8.72A4.6 4.6 0 0 1 46.97 17.88Z" fill="currentColor"/>
+  <path d="M17.97 20.88A4.6 4.6 0 0 1 17.03 11.72L46.03 8.72A4.6 4.6 0 0 1 46.97 17.88Z" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M47.5 18.3L47.5 24.3" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M40.5 32.3L40.5 26.3L47.5 24.3L54.5 26.3L54.5 32.3" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

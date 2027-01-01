@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Tspline Split</title>
+  <path d="M6 6L27 6L27 27L6 27Z" fill="#e2e8ef"/>
+  <path d="M6 6L27 6L27 27L6 27Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M37 6L58 6L58 27L37 27Z" fill="#b8c3cf"/>
+  <path d="M37 6L58 6L58 27L37 27Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M6 37L27 37L27 58L6 58Z" fill="#b8c3cf"/>
+  <path d="M6 37L27 37L27 58L6 58Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M37 37L58 37L58 58L37 58Z" fill="#e2e8ef"/>
+  <path d="M37 37L58 37L58 58L37 58Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 4L32 60" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4 32L60 32" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

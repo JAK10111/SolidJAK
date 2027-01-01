@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam slot</title>
+  <path d="M19.95 23.37L26.7 19.47L26.7 30.61L19.95 34.51Z" fill="#8e9faf"/>
+  <path d="M19.95 23.37L26.7 19.47L26.7 30.61L19.95 34.51Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M26.7 19.47L44.05 29.49L44.05 40.63L26.7 30.61Z" fill="#b8c3cf"/>
+  <path d="M26.7 19.47L44.05 29.49L44.05 40.63L26.7 30.61Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M59 26.43L32 42.02L32 53.16L59 37.57Z" fill="#8e9faf"/>
+  <path d="M59 26.43L32 42.02L32 53.16L59 37.57Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 42.02L5 26.43L5 37.57L32 53.16Z" fill="#b8c3cf"/>
+  <path d="M32 42.02L5 26.43L5 37.57L32 53.16Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 10.84L59 26.43L32 42.02L5 26.43ZM26.7 19.47L44.05 29.49L37.3 33.39L19.95 23.37Z" fill="#e2e8ef" fill-rule="evenodd"/>
+  <path d="M32 10.84L59 26.43L32 42.02L5 26.43ZM26.7 19.47L44.05 29.49L37.3 33.39L19.95 23.37Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill-rule="evenodd"/>
+  <path d="M26.7 19.47L44.05 29.49L44.05 36.18L26.7 26.15Z" fill="#328bd3"/>
+  <path d="M26.7 19.47L19.95 23.37L19.95 30.05L26.7 26.15Z" fill="#236ead"/>
+  <path d="M26.7 26.15L44.05 36.18L37.3 40.07L19.95 30.05Z" fill="#b9ddf8"/>
+  <path d="M26.7 19.47L44.05 29.49L37.3 33.39L19.95 23.37Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M44.05 36.18L26.7 26.15L19.95 30.05" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M26.7 19.47L26.7 26.15" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

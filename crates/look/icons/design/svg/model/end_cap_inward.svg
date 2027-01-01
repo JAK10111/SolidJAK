@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>End Cap Inward</title>
+  <path d="M7.23 27L24.55 37L24.55 59L7.23 49Z" fill="#b8c3cf"/>
+  <path d="M41.87 27L24.55 37L24.55 59L41.87 49Z" fill="#8e9faf"/>
+  <path d="M24.55 17L41.87 27L24.55 37L7.23 27Z" fill="#e2e8ef"/>
+  <path d="M24.55 17L41.87 27L41.87 49L24.55 59L7.23 49L7.23 27Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7.23 27L24.55 37L41.87 27" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24.55 37L24.55 59" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.02 19L24.55 24.5L24.55 32.5L15.02 27Z" fill="#328bd3"/>
+  <path d="M34.08 19L24.55 24.5L24.55 32.5L34.08 27Z" fill="#236ead"/>
+  <path d="M24.55 13.5L34.08 19L24.55 24.5L15.02 19Z" fill="#b9ddf8"/>
+  <path d="M24.55 13.5L34.08 19L34.08 27L24.55 32.5L15.02 27L15.02 19Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.02 19L24.55 24.5L34.08 19" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24.55 24.5L24.55 32.5" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7.23 27L7.23 15L24.55 5L41.87 15L41.87 27" fill="none" stroke="#236ead" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4.4"/>
+  <path d="M53.55 10L53.55 27" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M53.55 35L49.05 26L58.05 26Z" fill="#236ead"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Show Penetration</title>
+  <path d="M16 27.7Q21 10.7 32 10.7Q43 10.7 48 27.7Z" fill="currentColor"/>
+  <path d="M5 27.7L59 27.7" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="19" cy="35.7" r="2.6" fill="currentColor"/>
+  <circle cx="45" cy="35.7" r="2.6" fill="currentColor"/>
+  <circle cx="25" cy="43.7" r="2.6" fill="currentColor"/>
+  <circle cx="39" cy="43.7" r="2.6" fill="currentColor"/>
+  <circle cx="32" cy="50.7" r="2.6" fill="currentColor"/>
+</svg>

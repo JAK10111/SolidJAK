@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Select</title>
+  <path d="M6.81 14.64L28.46 27.14L28.46 52.14L6.81 39.64Z" fill="#328bd3"/>
+  <path d="M50.11 14.64L28.46 27.14L28.46 52.14L50.11 39.64Z" fill="#236ead"/>
+  <path d="M28.46 2.14L50.11 14.64L28.46 27.14L6.81 14.64Z" fill="#b9ddf8"/>
+  <path d="M28.46 2.14L50.11 14.64L50.11 39.64L28.46 52.14L6.81 39.64L6.81 14.64Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M6.81 14.64L28.46 27.14L50.11 14.64" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M28.46 27.14L28.46 52.14" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M35.46 31.14L35.46 56.14L41.96 50.64L46.46 60.14L51.96 57.64L47.46 48.64L55.46 48.14Z" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M35.46 31.14L35.46 56.14L41.96 50.64L46.46 60.14L51.96 57.64L47.46 48.64L55.46 48.14Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

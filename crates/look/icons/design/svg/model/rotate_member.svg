@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Rotate Member</title>
+  <path d="M7.89 17.47L36.47 33.97L36.47 49.97L7.89 33.47Z" fill="#b8c3cf"/>
+  <path d="M50.32 25.97L36.47 33.97L36.47 49.97L50.32 41.97Z" fill="#8e9faf"/>
+  <path d="M21.74 9.47L50.32 25.97L36.47 33.97L7.89 17.47Z" fill="#e2e8ef"/>
+  <path d="M21.74 9.47L50.32 25.97L50.32 41.97L36.47 49.97L7.89 33.47L7.89 17.47Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7.89 17.47L36.47 33.97L50.32 25.97" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M36.47 33.97L36.47 49.97" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M47.39 25.85A8 14 0 1 1 35.88 33.18" fill="none" stroke="#ffffff" stroke-width="7.65" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M47.39 25.85A8 14 0 1 1 35.88 33.18" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M57.39 28.97L44.39 19.97L42.39 32.97Z" fill="#236ead"/>
+</svg>

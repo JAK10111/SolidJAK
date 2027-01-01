@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Unisolate</title>
+  <path d="M14 6L21 6A8 8 0 0 1 29 14L29 21A8 8 0 0 1 21 29L14 29A8 8 0 0 1 6 21L6 14A8 8 0 0 1 14 6Z" fill="currentColor"/>
+  <path d="M14 35L21 35A8 8 0 0 1 29 43L29 50A8 8 0 0 1 21 58L14 58A8 8 0 0 1 6 50L6 43A8 8 0 0 1 14 35Z" fill="currentColor"/>
+  <path d="M43 6L50 6A8 8 0 0 1 58 14L58 21A8 8 0 0 1 50 29L43 29A8 8 0 0 1 35 21L35 14A8 8 0 0 1 43 6Z" fill="currentColor"/>
+  <path d="M43 35L50 35A8 8 0 0 1 58 43L58 50A8 8 0 0 1 50 58L43 58A8 8 0 0 1 35 50L35 43A8 8 0 0 1 43 35Z" fill="currentColor"/>
+</svg>

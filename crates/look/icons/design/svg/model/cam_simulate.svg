@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam simulate</title>
+  <path d="M6.64 29.63L31.64 44.06L31.64 55.16L6.64 40.73Z" fill="#b8c3cf"/>
+  <path d="M56.64 29.63L31.64 44.06L31.64 55.16L56.64 40.73Z" fill="#8e9faf"/>
+  <path d="M31.64 15.19L56.64 29.63L31.64 44.06L6.64 29.63Z" fill="#e2e8ef"/>
+  <path d="M31.64 15.19L56.64 29.63L56.64 40.73L31.64 55.16L6.64 40.73L6.64 29.63Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M6.64 29.63L31.64 44.06L56.64 29.63" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M31.64 44.06L31.64 55.16" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M19.14 6.73L19.14 28.73A5.5 3.18 0 0 0 30.14 28.73L30.14 6.73Z" fill="#ffffff" stroke="#ffffff" stroke-width="4.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M19.14 16.73L19.14 28.73A5.5 3.18 0 0 0 30.14 28.73L30.14 16.73Z" fill="#328bd3"/>
+  <path d="M26.57 16.73L26.57 31.7A5.5 3.18 0 0 0 30.14 28.73L30.14 16.73Z" fill="#236ead"/>
+  <path d="M19.14 16.73L19.14 28.73A5.5 3.18 0 0 0 30.14 28.73L30.14 16.73Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M19.14 6.73L19.14 16.73A5.5 3.18 0 0 0 30.14 16.73L30.14 6.73Z" fill="#b8c3cf"/>
+  <path d="M26.57 6.73L26.57 19.7A5.5 3.18 0 0 0 30.14 16.73L30.14 6.73Z" fill="#8e9faf"/>
+  <path d="M19.14 6.73L19.14 16.73A5.5 3.18 0 0 0 30.14 16.73L30.14 6.73Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M19.14 6.73A5.5 3.18 0 1 0 30.14 6.73A5.5 3.18 0 1 0 19.14 6.73Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="45.64" cy="48.73" r="13" fill="#ffffff"/>
+  <circle cx="45.64" cy="48.73" r="11.5" fill="#236ead"/>
+  <path d="M41.64 42.23L41.64 55.23L52.14 48.73Z" fill="#ffffff"/>
+</svg>

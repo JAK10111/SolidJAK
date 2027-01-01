@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Constraint Distance</title>
+  <path d="M8.09 34.86L34.07 49.86L34.07 53.86L8.09 38.86Z" fill="#b8c3cf"/>
+  <path d="M60.05 34.86L34.07 49.86L34.07 53.86L60.05 38.86Z" fill="#8e9faf"/>
+  <path d="M34.07 19.86L60.05 34.86L34.07 49.86L8.09 34.86Z" fill="#e2e8ef"/>
+  <path d="M34.07 19.86L60.05 34.86L60.05 38.86L34.07 53.86L8.09 38.86L8.09 34.86Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8.09 34.86L34.07 49.86L60.05 34.86" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M34.07 49.86L34.07 53.86" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23.68 21.86L34.07 27.86L34.07 40.86L23.68 34.86Z" fill="#b8c3cf"/>
+  <path d="M44.46 21.86L34.07 27.86L34.07 40.86L44.46 34.86Z" fill="#8e9faf"/>
+  <path d="M34.07 15.86L44.46 21.86L34.07 27.86L23.68 21.86Z" fill="#e2e8ef"/>
+  <path d="M34.07 15.86L44.46 21.86L44.46 34.86L34.07 40.86L23.68 34.86L23.68 21.86Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23.68 21.86L34.07 27.86L44.46 21.86" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M34.07 27.86L34.07 40.86" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8.07 16.86L8.07 42.86" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8.07 18.86L8.07 40.86" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8.07 8.86L2.67 18.86L13.47 18.86Z" fill="#236ead"/>
+  <path d="M8.07 50.86L2.67 40.86L13.47 40.86Z" fill="#236ead"/>
+</svg>

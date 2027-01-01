@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Show Passes</title>
+  <path d="M27 10L37 10A5 5 0 0 1 42 15L42 15A5 5 0 0 1 37 20L27 20A5 5 0 0 1 22 15L22 15A5 5 0 0 1 27 10Z" fill="currentColor"/>
+  <path d="M19 27L45 27A5 5 0 0 1 50 32L50 32A5 5 0 0 1 45 37L19 37A5 5 0 0 1 14 32L14 32A5 5 0 0 1 19 27Z" fill="currentColor"/>
+  <path d="M11 44L53 44A5 5 0 0 1 58 49L58 49A5 5 0 0 1 53 54L11 54A5 5 0 0 1 6 49L6 49A5 5 0 0 1 11 44Z" fill="currentColor"/>
+</svg>

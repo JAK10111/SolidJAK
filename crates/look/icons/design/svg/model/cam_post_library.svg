@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam post library</title>
+  <path d="M21 5L44 5L53 14L53 51L21 51L21 5Z" fill="#e2e8ef"/>
+  <path d="M21 5L44 5L53 14L53 51L21 51L21 5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M44 5L44 14L53 14Z" fill="#b8c3cf"/>
+  <path d="M44 5L44 14L53 14Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M11 13L34 13L43 22L43 59L11 59L11 13Z" fill="#e2e8ef"/>
+  <path d="M11 13L34 13L43 22L43 59L11 59L11 13Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M34 13L34 22L43 22Z" fill="#b8c3cf"/>
+  <path d="M34 13L34 22L43 22Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M18 43L29 43" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M37 43L28 48L28 38Z" fill="#236ead"/>
+</svg>

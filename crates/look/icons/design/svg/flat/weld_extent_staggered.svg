@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Extent Staggered</title>
+  <path d="M8 8L19 8A3 3 0 0 1 22 11L22 22A3 3 0 0 1 19 25L8 25A3 3 0 0 1 5 22L5 11A3 3 0 0 1 8 8Z" fill="currentColor"/>
+  <path d="M45 8L56 8A3 3 0 0 1 59 11L59 22A3 3 0 0 1 56 25L45 25A3 3 0 0 1 42 22L42 11A3 3 0 0 1 45 8Z" fill="currentColor"/>
+  <path d="M26.5 39L37.5 39A3 3 0 0 1 40.5 42L40.5 53A3 3 0 0 1 37.5 56L26.5 56A3 3 0 0 1 23.5 53L23.5 42A3 3 0 0 1 26.5 39Z" fill="currentColor"/>
+  <path d="M5 32L59 32" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

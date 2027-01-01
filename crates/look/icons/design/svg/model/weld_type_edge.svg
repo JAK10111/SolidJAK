@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Type Edge</title>
+  <path d="M5 23L28 23L28 57L5 57Z" fill="#b8c3cf"/>
+  <path d="M5 23L28 23L28 57L5 57Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M36 23L59 23L59 57L36 57Z" fill="#b8c3cf"/>
+  <path d="M36 23L59 23L59 57L36 57Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M28 57L28 23L36 23L36 57Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20 23Q32 7 44 23Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cam setup sheet</title>
+  <path d="M14 6L40 6L50 16L50 58L14 58L14 6Z" fill="#e2e8ef"/>
+  <path d="M14 6L40 6L50 16L50 58L14 58L14 6Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M40 6L40 16L50 16Z" fill="#b8c3cf"/>
+  <path d="M40 6L40 16L50 16Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.37 29.6L32 39.2L32 45.6L15.37 36Z" fill="#b8c3cf"/>
+  <path d="M48.63 29.6L32 39.2L32 45.6L48.63 36Z" fill="#8e9faf"/>
+  <path d="M32 20L48.63 29.6L32 39.2L15.37 29.6Z" fill="#e2e8ef"/>
+  <path d="M32 20L48.63 29.6L48.63 36L32 45.6L15.37 36L15.37 29.6Z" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.37 29.6L32 39.2L48.63 29.6" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 39.2L32 45.6" fill="none" stroke="#34465b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M21 50L43 50" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

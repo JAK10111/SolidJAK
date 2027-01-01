@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Weld Symbol</title>
+  <path d="M8.44 47.06L19.44 19.06L47.44 19.06" fill="none" stroke="#34465b" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M57.44 9.06L47.44 19.06L57.44 29.06" fill="none" stroke="#34465b" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4.44 57.06L4.44 41.06L15.44 46.06Z" fill="#34465b"/>
+  <path d="M26.44 19.06L41.44 19.06L26.44 34.06Z" fill="#b9ddf8" stroke="#236ead" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

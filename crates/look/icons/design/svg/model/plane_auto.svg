@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Plane Auto</title>
+  <path d="M4 24.2L30 7.2L60 22.2L34 40.2Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="31" cy="23.2" r="7" fill="#ffffff"/>
+  <circle cx="31" cy="23.2" r="4.6" fill="#236ead"/>
+  <path d="M33 26.2L33 51.2L39.5 45.7L44 55.2L49.5 52.7L45 43.7L53 43.2Z" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M33 26.2L33 51.2L39.5 45.7L44 55.2L49.5 52.7L45 43.7L53 43.2Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

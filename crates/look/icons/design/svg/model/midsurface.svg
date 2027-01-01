@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Midsurface</title>
+  <path d="M2.9 39.28L32 56.08L32 60.56L2.9 43.76Z" fill="#b8c3cf"/>
+  <path d="M61.1 39.28L32 56.08L32 60.56L61.1 43.76Z" fill="#8e9faf"/>
+  <path d="M32 22.48L61.1 39.28L32 56.08L2.9 39.28Z" fill="#e2e8ef"/>
+  <path d="M32 22.48L61.1 39.28L61.1 43.76L32 60.56L2.9 43.76L2.9 39.28Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M2.9 39.28L32 56.08L61.1 39.28" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 56.08L32 60.56" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 15.2L61.1 32L32 48.8L2.9 32Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M2.9 20.24L32 37.04L32 41.52L2.9 24.72Z" fill="#b8c3cf"/>
+  <path d="M61.1 20.24L32 37.04L32 41.52L61.1 24.72Z" fill="#8e9faf"/>
+  <path d="M32 3.44L61.1 20.24L32 37.04L2.9 20.24Z" fill="#e2e8ef"/>
+  <path d="M32 3.44L61.1 20.24L61.1 24.72L32 41.52L2.9 24.72L2.9 20.24Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M2.9 20.24L32 37.04L61.1 20.24" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 37.04L32 41.52" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

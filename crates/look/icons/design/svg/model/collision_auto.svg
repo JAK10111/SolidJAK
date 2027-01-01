@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Collision Auto</title>
+  <path d="M2.25 26.86L23.03 38.86L23.03 62.86L2.25 50.86Z" fill="#b8c3cf"/>
+  <path d="M43.81 26.86L23.03 38.86L23.03 62.86L43.81 50.86Z" fill="#8e9faf"/>
+  <path d="M23.03 14.86L43.81 26.86L23.03 38.86L2.25 26.86Z" fill="#e2e8ef"/>
+  <path d="M23.03 14.86L43.81 26.86L43.81 50.86L23.03 62.86L2.25 50.86L2.25 26.86Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M2.25 26.86L23.03 38.86L43.81 26.86" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23.03 38.86L23.03 62.86" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M45.03 2.86L48.42 14.47L60.03 17.86L48.42 21.25L45.03 32.86L41.64 21.25L30.03 17.86L41.64 14.47Z" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M45.03 2.86L48.42 14.47L60.03 17.86L48.42 21.25L45.03 32.86L41.64 21.25L30.03 17.86L41.64 14.47Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

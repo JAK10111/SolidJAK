@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Select Faces Edges</title>
+  <path d="M32 4L57 17.5L32 31L7 17.5Z" fill="currentColor"/>
+  <path d="M32 5.5L56 18.5L56 45.5L32 58.5L8 45.5L8 18.5Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 33.5L32 57.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="32" cy="31.5" r="7.5" fill="#ffffff"/>
+  <path d="M27.4 31.5A4.6 4.6 0 1 0 36.6 31.5A4.6 4.6 0 1 0 27.4 31.5Z" fill="currentColor"/>
+</svg>
