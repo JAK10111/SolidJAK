@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_mac.svg" height="46" alt="Für Mac laden" /></a>
-  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_windows.svg" height="46" alt="Für Windows laden" /></a>
-  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_linux.svg" height="46" alt="Für Linux laden" /></a>
+  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_mac.svg" width="28%" alt="Für Mac laden" /></a>
+  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_windows.svg" width="28%" alt="Für Windows laden" /></a>
+  <a href="../../releases/latest"><img src="assets/solidjak/seite/laden_linux.svg" width="28%" alt="Für Linux laden" /></a>
 </p>
 
 <p align="center">
